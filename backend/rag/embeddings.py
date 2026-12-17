@@ -1,26 +1,30 @@
-
 import numpy as np
-
-from sentence_transformers import SentenceTransformer
+from threading import Lock
 
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
 _embedding_model = None
+_model_lock = Lock()
 
 
 def get_embedding_model():
 
     global _embedding_model
 
-    if _embedding_model is None:
+    with _model_lock:
 
-        _embedding_model = SentenceTransformer(
-            MODEL_NAME,
-            device="cpu"
-        )
+        if _embedding_model is None:
 
-    return _embedding_model
+            # Import only when embeddings are required.
+            from sentence_transformers import SentenceTransformer
+
+            _embedding_model = SentenceTransformer(
+                MODEL_NAME,
+                device="cpu"
+            )
+
+        return _embedding_model
 
 
 def generate_embeddings(texts):
@@ -32,7 +36,7 @@ def generate_embeddings(texts):
 
     embeddings = model.encode(
         texts,
-        batch_size=32,
+        batch_size=8,
         normalize_embeddings=True,
         show_progress_bar=False,
         convert_to_numpy=True
