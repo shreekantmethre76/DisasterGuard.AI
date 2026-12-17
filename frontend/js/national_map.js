@@ -712,157 +712,242 @@ const NationalMapService = {
     // MONITORING POINT POPUP
     // ==========================================
 
+
     createMonitoringPopup(point) {
 
         const popup = this.createPopup(
-
-            point.location_name ||
-
-            "Monitoring Location"
-
+            point.location_name || "Monitoring Location"
         );
 
         this.addPopupRow(
-
             popup,
-
             "State / UT",
-
             point.state
-
         );
 
         this.addPopupRow(
-
             popup,
-
-            "Location ID",
-
-            point.location_id
-
-        );
-
-        this.addPopupRow(
-
-            popup,
-
             "Coordinates",
-
             `${Number(point.latitude).toFixed(4)}, ` +
-
             `${Number(point.longitude).toFixed(4)}`
-
         );
 
-        this.addPopupRow(
+        const weatherContainer =
+            document.createElement("div");
 
-            popup,
+        weatherContainer.className =
+            "district-live-weather";
 
-            "Saved weather",
+        popup.append(weatherContainer);
 
-            point.weather_available
+        const status = document.createElement("p");
 
-                ? "Available"
+        status.className = "district-weather-status";
 
-                : "Unavailable"
+        popup.append(status);
 
-        );
+        const refreshButton =
+            document.createElement("button");
 
-        if (point.weather_available) {
+        refreshButton.type = "button";
 
-            const current =
-                point.current_weather || {};
+        refreshButton.className =
+            "district-weather-refresh";
 
-            const summary =
-                point.weather_summary || {};
+        refreshButton.textContent =
+            "Refresh Local Weather";
+
+        popup.append(refreshButton);
+
+        const renderWeather = (
+            current,
+            summary,
+            fetchedAt,
+            saved = false
+        ) => {
+
+            weatherContainer.replaceChildren();
 
             this.addPopupRow(
-
-                popup,
-
-                "Saved temperature",
-
+                weatherContainer,
+                saved ? "Saved temperature" : "Temperature",
                 this.formatValue(
-                    current.temperature_2m,
-                    " °C"
+                    current.temperature_2m, " °C"
                 )
-
             );
 
             this.addPopupRow(
-
-                popup,
-
-                "Saved humidity",
-
+                weatherContainer,
+                saved ? "Saved humidity" : "Humidity",
                 this.formatValue(
-                    current.relative_humidity_2m,
-                    "%"
+                    current.relative_humidity_2m, "%"
                 )
-
             );
 
             this.addPopupRow(
+                weatherContainer,
+                "Wind speed",
+                this.formatValue(
+                    current.wind_speed_10m, " km/h"
+                )
+            );
 
-                popup,
-
+            this.addPopupRow(
+                weatherContainer,
                 "Forecast total rainfall",
-
                 this.formatValue(
+                    summary.total_rainfall_mm ??
                     summary.total_forecast_rainfall_mm,
                     " mm"
                 )
-
             );
 
             this.addPopupRow(
-
-                popup,
-
+                weatherContainer,
                 "Maximum daily rainfall",
-
                 this.formatValue(
                     summary.maximum_daily_rainfall_mm,
                     " mm"
                 )
-
             );
 
             this.addPopupRow(
-
-                popup,
-
+                weatherContainer,
                 "Maximum forecast wind gust",
-
                 this.formatValue(
                     summary.maximum_wind_gusts_kmh,
                     " km/h"
                 )
-
             );
 
             this.addPopupRow(
-
-                popup,
-
+                weatherContainer,
                 "Weather fetched",
-
-                NationalService.formatDate(
-                    point.weather_fetched_at
-                )
-
+                fetchedAt
+                    ? NationalService.formatDate(fetchedAt)
+                    : "Unavailable"
             );
+
+        };
+
+        if (point.weather_available) {
+
+            renderWeather(
+                point.current_weather || {},
+                point.weather_summary || {},
+                point.weather_fetched_at,
+                true
+            );
+
+            status.textContent =
+                "Showing saved national weather.";
+
+        } else {
+
+            status.textContent =
+                "No saved weather available.";
 
         }
 
+        let loading = false;
+        let hasLocalWeather = false;
+
+        const loadWeather = async () => {
+
+            if (loading) return;
+
+            loading = true;
+
+            refreshButton.disabled = true;
+
+            status.textContent =
+                "Fetching local weather...";
+
+            const controller = new AbortController();
+
+            const timeout = setTimeout(
+                () => controller.abort(),
+                45000
+            );
+
+            try {
+
+                const params = new URLSearchParams({
+                    latitude: point.latitude,
+                    longitude: point.longitude,
+                    forecast_days: 7
+                });
+
+                const response = await fetch(
+                    `/api/weather?${params}`,
+                    { signal: controller.signal }
+                );
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        `Weather request failed: ${response.status}`
+                    );
+
+                }
+
+                const data = await response.json();
+
+                if (data.status !== "success") {
+
+                    throw new Error("Weather unavailable");
+
+                }
+
+                renderWeather(
+                    data.current_weather || {},
+                    data.summary || {},
+                    data.fetched_at
+                );
+
+                hasLocalWeather = true;
+
+                status.textContent = data.cached
+                    ? "Local weather from 5-minute cache."
+                    : "Latest weather retrieved.";
+
+            } catch (error) {
+
+                console.warn(
+                    "District weather unavailable:",
+                    error
+                );
+
+                status.textContent = hasLocalWeather
+                    ? "Refresh failed. Showing previous local weather."
+                    : point.weather_available
+                        ? "Local weather unavailable. Showing saved data."
+                        : "Weather temporarily unavailable.";
+
+            } finally {
+
+                clearTimeout(timeout);
+
+                loading = false;
+
+                refreshButton.disabled = false;
+
+            }
+
+        };
+
+        refreshButton.addEventListener(
+            "click",
+            loadWeather
+        );
+
+        popup.loadLocalWeather = loadWeather;
+
         this.addPopupNote(
-
             popup,
-
-            "District representative point. Saved weather " +
-
-            "freshness is not independently verified."
-
+            "Source: Open-Meteo. District representative " +
+            "location. Local weather does not update the " +
+            "national disaster assessment. Not an official warning."
         );
 
         return popup;
@@ -1110,9 +1195,16 @@ const NationalMapService = {
 
             });
 
-            marker.bindPopup(
-                this.createMonitoringPopup(point)
-            );
+            const monitoringPopup =
+                this.createMonitoringPopup(point);
+
+            marker.bindPopup(monitoringPopup);
+
+            marker.on("popupopen", () => {
+
+                monitoringPopup.loadLocalWeather();
+
+            });
 
             monitoringMarkers.push(marker);
 

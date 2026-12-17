@@ -1,6 +1,7 @@
 
 import sys
 import time
+import pytest
 from pathlib import Path
 
 # Add project root to Python path
@@ -13,6 +14,17 @@ from backend.services.flood_service import flood_service
 from backend.services.earthquake_service import earthquake_service
 from backend.services.cyclone_service import cyclone_service
 from backend.services.landslide_service import landslide_service
+
+
+
+@pytest.fixture(scope="module", autouse=True)
+def initialize_ml_models():
+    model_loader.load_all_models()
+
+    status = model_loader.get_model_status()
+
+    assert len(status) == 4
+    assert all(item["loaded"] for item in status.values())
 
 
 def test_flood():

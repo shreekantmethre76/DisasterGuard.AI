@@ -25,7 +25,7 @@ load_dotenv()
 
 class NationalAIService:
 
-    PROMPT_VERSION = "v1"
+    PROMPT_VERSION = "v2-brief"
 
     DISCLAIMER = (
         "AI-generated explanation of available disaster "
@@ -459,22 +459,49 @@ RULES:
 14. If timestamps are unavailable, explicitly state
     that source freshness cannot be established.
 
-Use the following Markdown headings:
 
-## National Situation
 
-## Current Recorded Events
+RESPONSE FORMAT:
 
-## Seven-Day Outlook
+Create a short and actionable disaster briefing.
 
-## Locations Requiring Attention
+Use exactly these three Markdown headings:
+
+## Areas Requiring Attention
+
+- Mention only important flagged hazards and locations.
+- Group locations with similar hazards.
+- Include forecast dates only when supported by the data.
+- Distinguish recorded events from experimental outlooks.
+- Do not repeat general dashboard statistics.
+- If no locations are flagged, state this without
+  implying that there is no disaster risk.
 
 ## Safety Recommendations
 
-## Data Coverage and Limitations
+- Give two or three short practical precautions.
+- Recommend following official authority warnings.
 
-Keep the response concise, readable and approximately
-250 to 450 words.
+## Important Note
+
+- Briefly mention incomplete services, limited coverage
+  and unavailable or outdated source information.
+- State that experimental assessments are not official
+  disaster warnings.
+
+STRICT WRITING REQUIREMENTS:
+
+- Aim for 80 to 100 words.
+- Maximum requested length: 120 words.
+- Use short bullet points.
+- No long paragraphs.
+- No repeated information.
+- No raw timestamps or technical field names.
+- Do not invent dates, locations or disaster warnings.
+- Never change the year supplied in forecast data.
+- Omit uncertain forecast dates.
+- Preserve all safety and accuracy rules above.
+- Prioritize essential safety limitations over brevity.
 
 NATIONAL ASSESSMENT DATA:
 """
@@ -651,7 +678,7 @@ NATIONAL ASSESSMENT DATA:
 
                 temperature=0.1,
 
-                max_output_tokens=1536
+                max_output_tokens=512
 
             )
 

@@ -97,26 +97,11 @@
 
         </nav>
 
-        <div class="nav-label">INFORMATION</div>
 
-        <nav class="navigation">
-
-            <a href="#sources" class="nav-link">
-                <i data-lucide="book-open"></i>
-                <span>Data Sources</span>
-            </a>
-
-            <a href="/docs" class="nav-link"
-               target="_blank" rel="noopener noreferrer">
-                <i data-lucide="code"></i>
-                <span>API Documentation</span>
-            </a>
-
-        </nav>
 
         <div class="sidebar-footer">
 
-            <div class="system-status">
+            <div class="system-status" style="display: none;">
 
                 <span class="status-dot"
                       id="backend-status-dot"></span>
@@ -685,7 +670,7 @@
 
                     <div>
                         <h3>Select Location</h3>
-                        <p>Choose an area to analyze.</p>
+                        <p>Search a city or use your current location.</p>
                     </div>
 
                     <i data-lucide="map-pin"></i>
@@ -731,7 +716,7 @@
                     <i data-lucide="map-pin"></i>
 
                     <span id="selected-location-name">
-                        No location selected
+                        Select a location to view weather and disaster assessments.
                     </span>
 
                     <span id="selected-coordinates"></span>
@@ -756,7 +741,7 @@
 
                 <div>
                     <h2>Weather Overview</h2>
-                    <p>Current environmental conditions</p>
+                    <p>Latest available weather conditions for your selected location.</p>
                 </div>
 
                 <span class="data-label">Open-Meteo</span>
@@ -1294,105 +1279,53 @@
 
         <!-- ================= DATA SOURCES ================= -->
 
-        <section id="sources" class="section">
 
-            <div class="section-heading">
 
-                <div>
 
-                    <h2>Data Sources & Transparency</h2>
+        <!-- ================= FOOTER ================= -->
 
-                    <p>
-                        Understand the information behind
-                        each assessment.
-                    </p>
+        <footer class="footer">
 
-                </div>
+            <p>
+                DisasterGuard AI &copy; 2026
+                | Academic Mini Project
+            </p>
 
-            </div>
+            <p>
+                Experimental Disaster Intelligence
+                and Preparedness Platform
+            </p>
 
-            <div class="panel sources-panel">
 
-                <div class="source-item">
+<details style="margin: 12px 0; font-size: 13px;">
+    <summary style="cursor: pointer;">
+        About &amp; Data Sources
+    </summary>
 
-                    <i data-lucide="cloud-sun"></i>
+    <p style="margin-top: 12px;">
+        Weather and hydrology:
+        <a href="https://open-meteo.com/" target="_blank"
+           rel="noopener noreferrer">Open-Meteo</a>
+        &middot; Earthquakes:
+        <a href="https://earthquake.usgs.gov/" target="_blank"
+           rel="noopener noreferrer">USGS</a>
+        &middot; Cyclones:
+        <a href="https://www.gdacs.org/" target="_blank"
+           rel="noopener noreferrer">GDACS</a>
+        &middot; Safety guidance:
+        <a href="https://nidm.gov.in/" target="_blank"
+           rel="noopener noreferrer">NIDM</a>
+    </p>
 
-                    <div>
+    <p>
+        Powered by XGBoost, MiniLM, FAISS and Gemini.
+    </p>
 
-                        <h4>Open-Meteo</h4>
-
-                        <p>
-                            Weather, rainfall, river discharge,
-                            soil moisture and elevation data.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="source-item">
-
-                    <i data-lucide="activity"></i>
-
-                    <div>
-
-                        <h4>USGS</h4>
-
-                        <p>Recorded earthquake information.</p>
-
-                    </div>
-
-                </div>
-
-                <div class="source-item">
-
-                    <i data-lucide="globe"></i>
-
-                    <div>
-
-                        <h4>GDACS</h4>
-
-                        <p>Available cyclone event and track information.</p>
-
-                    </div>
-
-                </div>
-
-                <div class="source-item">
-
-                    <i data-lucide="book-open"></i>
-
-                    <div>
-
-                        <h4>NIDM Knowledge Base</h4>
-
-                        <p>
-                            Retrieved disaster preparedness
-                            and safety guidance.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="source-item">
-
-                    <i data-lucide="brain"></i>
-
-                    <div>
-
-                        <h4>Machine Learning & RAG</h4>
-
-                        <p>
-                            XGBoost, MiniLM embeddings,
-                            FAISS and Gemini.
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <details class="model-limitations">
+    <p>
+        Experimental assessments — not official emergency warnings.
+    </p>
+</details>
+<details class="model-limitations">
 
                     <summary>Important Model Limitations</summary>
 
@@ -1423,27 +1356,7 @@
                     </p>
 
                 </details>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= FOOTER ================= -->
-
-        <footer class="footer">
-
-            <p>
-                DisasterGuard AI &copy; 2026
-                | Academic Mini Project
-            </p>
-
-            <p>
-                Experimental Disaster Intelligence
-                and Preparedness Platform
-            </p>
-
-        </footer>
+</footer>
 
     </main>
 

@@ -48,9 +48,9 @@ const NotificationService = {
             '.nav-link[href="#assistant"]'
         );
 
-        const sourcesSection = this.get("sources");
+        const assistantSection = this.get("assistant");
 
-        if (!assistantLink || !sourcesSection) return;
+        if (!assistantLink || !assistantSection) return;
 
         const link = document.createElement("a");
 
@@ -306,7 +306,7 @@ const NotificationService = {
             </div>
         `;
 
-        sourcesSection.before(section);
+        assistantSection.after(section);
 
         this.bindEvents();
         this.restoreSession();

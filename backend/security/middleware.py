@@ -102,7 +102,7 @@ class SecurityMiddleware:
             await self.app(scope, receive, send)
             return
 
-        path = scope.get("path", "")
+        path = scope.get("path", "").rstrip("/") or "/"
         method = scope.get("method", "GET")
 
         production = self.production_mode()
@@ -118,7 +118,7 @@ class SecurityMiddleware:
                 security_headers = {
                     b"x-content-type-options": b"nosniff",
                     b"x-frame-options": b"DENY",
-                    b"referrer-policy": b"no-referrer",
+                    b"referrer-policy": b"strict-origin-when-cross-origin",
                     b"permissions-policy": (
                         b"camera=(), microphone=(), "
                         b"geolocation=(self)"
@@ -234,7 +234,17 @@ class SecurityMiddleware:
 
             while True:
 
-                message = await receive()
+                try:
+                    message = await asyncio.wait_for(
+                        receive(),
+                        timeout=10
+                    )
+                except asyncio.TimeoutError:
+                    await reject(
+                        408,
+                        "Request body timed out."
+                    )
+                    return
 
                 if message["type"] == "http.disconnect":
                     return
@@ -282,6 +292,7 @@ class SecurityMiddleware:
             path.startswith("/api/intelligent/")
             or path.startswith("/api/rag/")
             or path == "/api/assessment"
+            or path == "/api/weather"
             or path == "/api/national/ai-summary"
         )
 

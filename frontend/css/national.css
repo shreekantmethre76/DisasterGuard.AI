@@ -671,3 +671,41 @@
     }
 
 }
+
+
+/* District local weather */
+
+.district-live-weather {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.district-weather-status {
+    color: #67e8f9;
+    font-size: 12px;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.district-weather-refresh {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    border-radius: 8px;
+    background: rgba(34, 211, 238, 0.1);
+    color: #67e8f9;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.district-weather-refresh:hover {
+    background: rgba(34, 211, 238, 0.2);
+}
+
+.district-weather-refresh:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}

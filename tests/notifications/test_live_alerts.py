@@ -45,7 +45,7 @@ TEST_LOCATIONS = [
 ]
 
 
-def test_disaster(test_case):
+def check_disaster(test_case):
 
     start_time = time.time()
 
@@ -469,7 +469,7 @@ def run_tests():
 
     for test_case in TEST_LOCATIONS:
 
-        result = test_disaster(test_case)
+        result = check_disaster(test_case)
 
         results.append(result)
 
