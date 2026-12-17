@@ -9,7 +9,6 @@ const NationalService = {
 
     refreshing: false,
 
-    generatingAI: false,
 
     statusData: null,
 
@@ -17,7 +16,6 @@ const NationalService = {
 
     stateData: [],
 
-    snapshotKey: null,
 
     pollTimer: null,
 
@@ -39,13 +37,7 @@ const NationalService = {
 
             });
 
-        document
-            .getElementById("national-ai-button")
-            .addEventListener("click", () => {
 
-                this.generateAI();
-
-            });
 
         document
             .getElementById("national-state-search")
@@ -64,8 +56,7 @@ const NationalService = {
 
             if (
                 !document.hidden &&
-                !this.refreshing &&
-                !this.generatingAI
+                !this.refreshing
             ) {
 
                 this.load();
@@ -201,10 +192,7 @@ const NationalService = {
 
         icon.setAttribute(
             "data-lucide",
-            loading ? "loader-circle" :
-                id === "national-ai-button"
-                    ? "sparkles"
-                    : "refresh-cw"
+            loading ? "loader-circle" : "refresh-cw"
         );
 
         if (loading) {
@@ -226,23 +214,6 @@ const NationalService = {
 
     },
 
-    updateAIButton() {
-
-        document.getElementById(
-            "national-ai-button"
-        ).disabled = (
-
-            this.generatingAI ||
-
-            this.refreshing ||
-
-            !this.assessmentData?.snapshot_available ||
-
-            this.assessmentData?.is_stale === true
-
-        );
-
-    },
 
     // ==========================================
     // LOAD SAVED NATIONAL DATA
@@ -333,7 +304,6 @@ const NationalService = {
 
             }
 
-            this.updateAIButton();
 
         } catch (error) {
 
@@ -346,7 +316,6 @@ const NationalService = {
                 error.message
             );
 
-            this.updateAIButton();
 
         } finally {
 
@@ -422,23 +391,6 @@ const NationalService = {
         const serviceStatus =
             assessment.service_status || {};
 
-        const newKey = data.cached_at || null;
-
-        if (
-            this.snapshotKey !== newKey ||
-            data.is_stale ||
-            !data.snapshot_available
-        ) {
-
-            this.clearAI(
-                data.is_stale
-                    ? "Refresh the expired snapshot before generating an AI summary."
-                    : "Generate an AI summary of the available national assessment."
-            );
-
-        }
-
-        this.snapshotKey = newKey;
 
         this.setText(
             "national-last-update",
@@ -452,9 +404,12 @@ const NationalService = {
 
         this.setStatus(
 
-            data.is_stale
-                ? "stale"
-                : data.status || "unavailable"
+            !data.snapshot_available &&
+            this.statusData?.refresh?.refresh_in_progress
+                ? "busy"
+                : data.is_stale
+                    ? "stale"
+                    : data.status || "unavailable"
 
         );
 
@@ -462,8 +417,10 @@ const NationalService = {
 
             this.setText(
                 "national-message",
-                "No saved national assessment is available. " +
-                "Use Refresh National Data to retrieve information."
+                this.statusData?.refresh?.refresh_in_progress
+                    ? "Collecting national weather and disaster data. "
+                      + "The dashboard will update automatically."
+                    : "Waiting for the first automatic national assessment."
             );
 
         } else if (data.is_stale) {
@@ -734,83 +691,25 @@ const NationalService = {
 
     async refresh() {
 
-        if (
-            this.refreshing ||
-            this.loading ||
-            this.generatingAI
-        ) return;
-
-        const confirmed = window.confirm(
-
-            "Refresh national disaster information?\n\n" +
-
-            "This may contact weather and disaster APIs " +
-
-            "and take several minutes. Existing cached " +
-
-            "data will be reused where possible."
-
-        );
-
-        if (!confirmed) return;
+        if (this.refreshing || this.loading) return;
 
         this.refreshing = true;
 
-        this.updateAIButton();
-
         this.setButtonLoading(
-
             "national-refresh",
-
             true,
-
-            "Refreshing national data..."
-
-        );
-
-        this.setStatus("busy");
-
-        this.setText(
-            "national-message",
-            "National refresh in progress. " +
-            "Please wait while the backend processes the assessment."
+            "Loading latest data..."
         );
 
         try {
 
-            const result =
-                await API.refreshNational(
-                    true,
-                    true
-                );
-
             await this.load();
-
-            if (
-                result.status === "failed" ||
-                result.status === "unavailable"
-            ) {
-
-                this.setText(
-                    "national-message",
-                    result.message ||
-                    "Refresh failed. Saved information may be outdated."
-                );
-
-            } else if (result.status === "busy") {
-
-                this.setText(
-                    "national-message",
-                    "A national refresh is already running."
-                );
-
-            }
 
         } catch (error) {
 
             this.setText(
                 "national-message",
-                error.message
+                "Unable to load national data. Please try again."
             );
 
         } finally {
@@ -818,256 +717,10 @@ const NationalService = {
             this.refreshing = false;
 
             this.setButtonLoading(
-
                 "national-refresh",
-
                 false,
-
                 "Refresh National Data"
-
             );
-
-            this.updateAIButton();
-
-        }
-
-    },
-
-    // ==========================================
-    // SAFE AI MARKDOWN DISPLAY
-    // ==========================================
-
-    appendFormattedText(element, text) {
-
-        const parts = String(text).split(
-            /(\*\*[^*]+\*\*)/g
-        );
-
-        for (const part of parts) {
-
-            if (
-                part.startsWith("**") &&
-                part.endsWith("**")
-            ) {
-
-                const strong =
-                    document.createElement("strong");
-
-                strong.textContent =
-                    part.slice(2, -2);
-
-                element.append(strong);
-
-            } else {
-
-                element.append(
-                    document.createTextNode(part)
-                );
-
-            }
-
-        }
-
-    },
-
-    renderAIAnswer(answer) {
-
-        const container =
-            document.getElementById(
-                "national-ai-answer"
-            );
-
-        container.replaceChildren();
-
-        let list = null;
-
-        for (const rawLine of answer.split("\n")) {
-
-            const line = rawLine.trim();
-
-            if (!line) {
-
-                list = null;
-
-                continue;
-
-            }
-
-            if (/^#{1,6}\s/.test(line)) {
-
-                list = null;
-
-                const heading =
-                    document.createElement("h4");
-
-                this.appendFormattedText(
-                    heading,
-                    line.replace(/^#{1,6}\s+/, "")
-                );
-
-                container.append(heading);
-
-            } else if (/^[-*]\s/.test(line)) {
-
-                if (!list) {
-
-                    list = document.createElement("ul");
-
-                    container.append(list);
-
-                }
-
-                const item =
-                    document.createElement("li");
-
-                this.appendFormattedText(
-                    item,
-                    line.replace(/^[-*]\s+/, "")
-                );
-
-                list.append(item);
-
-            } else {
-
-                list = null;
-
-                const paragraph =
-                    document.createElement("p");
-
-                this.appendFormattedText(
-                    paragraph,
-                    line
-                );
-
-                container.append(paragraph);
-
-            }
-
-        }
-
-    },
-
-    clearAI(message) {
-
-        this.setText(
-            "national-ai-answer",
-            message
-        );
-
-        this.setText(
-            "national-ai-meta",
-            ""
-        );
-
-    },
-
-    // ==========================================
-    // GEMINI NATIONAL SUMMARY
-    // ==========================================
-
-    async generateAI() {
-
-        if (
-            this.generatingAI ||
-            this.refreshing ||
-            !this.assessmentData?.snapshot_available ||
-            this.assessmentData?.is_stale
-        ) return;
-
-        this.generatingAI = true;
-
-        const expectedSnapshot = this.snapshotKey;
-
-        this.setButtonLoading(
-
-            "national-ai-button",
-
-            true,
-
-            "Generating AI summary..."
-
-        );
-
-        this.clearAI(
-            "Gemini is analyzing the saved national assessment..."
-        );
-
-        try {
-
-            const result =
-                await API.generateNationalAI(false);
-
-            if (result.status !== "success") {
-
-                throw new Error(
-
-                    result.message ||
-                    "AI summary is unavailable."
-
-                );
-
-            }
-
-            const latest =
-                await API.getNationalAssessment();
-
-            this.assessmentData = latest;
-
-            if (
-
-                latest.is_stale ||
-
-                latest.cached_at !== expectedSnapshot ||
-
-                result.snapshot_cached_at !== latest.cached_at
-
-            ) {
-
-                this.renderAssessment(latest);
-
-                throw new Error(
-
-                    "The national snapshot changed or expired. " +
-
-                    "Generate the summary again."
-
-                );
-
-            }
-
-            this.renderAIAnswer(result.answer);
-
-            this.setText(
-                "national-ai-meta",
-
-                `Model: ${result.model} | ${
-                    result.retrieval_status === "cached"
-                        ? "Cached summary"
-                        : "Generated summary"
-                } | ${
-                    this.formatDate(result.generated_at)
-                }`
-            );
-
-        } catch (error) {
-
-            this.clearAI(error.message);
-
-        } finally {
-
-            this.generatingAI = false;
-
-            this.setButtonLoading(
-
-                "national-ai-button",
-
-                false,
-
-                "Generate AI Summary"
-
-            );
-
-            this.updateAIButton();
 
         }
 
