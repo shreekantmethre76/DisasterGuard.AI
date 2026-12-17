@@ -1,0 +1,119 @@
+# ==========================================
+# DISASTERGUARD AI - GIT IGNORE
+# ==========================================
+
+# Virtual environments
+.venv/
+.venv-production/
+.venv-*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+# Exclude training datasets
+datasets/*
+
+# Include runtime monitoring locations
+!datasets/config/
+datasets/config/*
+!datasets/config/india_monitoring_locations.csv
+!datasets/config/india_district_monitoring_locations.csv
+
+# Include required historical cyclone dataset
+!datasets/raw/
+datasets/raw/*
+!datasets/raw/cyclone/
+datasets/raw/cyclone/*
+!datasets/raw/cyclone/cyclone_north_indian_ocean_clean.csv
+
+# ==========================================
+# TRAINED ML MODELS
+# ==========================================
+
+*.pkl
+*.joblib
+
+# Flood
+!models/flood/flood_xgboost.pkl
+!models/flood/flood_features.pkl
+
+# Earthquake
+!models/earthquake/earthquake_xgboost.pkl
+!models/earthquake/earthquake_features.pkl
+
+# Cyclone
+!models/cyclone/cyclone_xgboost.pkl
+!models/cyclone/cyclone_features.pkl
+
+# Landslide
+!models/landslide/landslide_xgboost.pkl
+!models/landslide/landslide_features.pkl
+
+# ==========================================
+# RAG VECTOR DATABASE
+# ==========================================
+
+vector_db/*
+!vector_db/disaster_index.faiss
+!vector_db/chunks.json
+
+# ==========================================
+# PRIVATE RUNTIME DATA
+# ==========================================
+
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# ==========================================
+# BACKUPS AND TEMPORARY FILES
+# ==========================================
+
+backups/
+*_review.txt
+*_output.txt
+production_dependency_check.txt
+
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local model caches
+.cache/
+huggingface_cache/

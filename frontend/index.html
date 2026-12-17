@@ -1,0 +1,1491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="DisasterGuard AI - Disaster Intelligence and Preparedness Platform">
+
+    <title>DisasterGuard AI | Disaster Intelligence</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Leaflet Maps -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Leaflet Marker Clustering -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/national.css">
+    <link rel="stylesheet" href="css/notifications.css">
+
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+
+            <div>
+                <h2>DisasterGuard<span> AI</span></h2>
+                <p>Disaster Intelligence</p>
+            </div>
+
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <a href="#national" class="nav-link active">
+    <i data-lucide="globe"></i>
+    <span>India Live Disaster Monitor</span>
+</a>
+
+<a href="#overview" class="nav-link">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="#weather" class="nav-link">
+                <i data-lucide="cloud-sun"></i>
+                <span>Weather Forecast</span>
+            </a>
+
+            <a href="#disasters" class="nav-link">
+                <i data-lucide="shield-alert"></i>
+                <span>Disaster Assessment</span>
+            </a>
+
+            <a href="#map-section" class="nav-link">
+                <i data-lucide="map"></i>
+                <span>Interactive Map</span>
+            </a>
+
+            <a href="#assistant" class="nav-link">
+                <i data-lucide="messages-square"></i>
+                <span>AI Assistant</span>
+            </a>
+
+        </nav>
+
+        <div class="nav-label">INFORMATION</div>
+
+        <nav class="navigation">
+
+            <a href="#sources" class="nav-link">
+                <i data-lucide="book-open"></i>
+                <span>Data Sources</span>
+            </a>
+
+            <a href="/docs" class="nav-link"
+               target="_blank" rel="noopener noreferrer">
+                <i data-lucide="code"></i>
+                <span>API Documentation</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <div class="system-status">
+
+                <span class="status-dot"
+                      id="backend-status-dot"></span>
+
+                <span id="backend-status">
+                    Not connected
+                </span>
+
+            </div>
+
+            <p>DisasterGuard AI v1.0</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button id="menu-toggle"
+                        class="icon-button"
+                        aria-label="Toggle navigation">
+
+                    <i data-lucide="menu"></i>
+
+                </button>
+
+                <div>
+
+                    <h1>Disaster Intelligence</h1>
+
+                    <p>Monitor. Understand. Prepare.</p>
+
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <span id="current-date">--</span>
+
+                <button class="icon-button"
+                        id="refresh-button"
+                        aria-label="Refresh assessment">
+
+                    <i data-lucide="refresh-cw"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+<!-- ================= NATIONAL MONITOR ================= -->
+
+<section id="national" class="section national-section">
+
+    <div class="national-banner">
+
+        <div>
+
+            <span class="national-eyebrow">
+                NATIONAL DISASTER INTELLIGENCE
+            </span>
+
+            <h2>India Live Disaster Monitor</h2>
+
+            <p>
+                Recorded disaster events, weather monitoring
+                and experimental disaster outlooks across India.
+            </p>
+
+            <div class="national-banner-actions">
+
+                <button id="national-refresh"
+                        class="primary-button"
+                        type="button">
+
+                    <i data-lucide="refresh-cw"></i>
+                    Refresh National Data
+
+                </button>
+
+                <span id="national-status"
+                      class="national-status"
+                      role="status">
+
+                    Loading...
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="national-banner-icon">
+            <i data-lucide="globe"></i>
+        </div>
+
+    </div>
+
+    <!-- UPDATE INFORMATION -->
+
+    <div class="national-update-bar">
+
+        <div>
+            <span>Last snapshot</span>
+            <strong id="national-last-update">--</strong>
+        </div>
+
+        <div>
+            <span>Next automatic refresh</span>
+            <strong id="national-next-update">--</strong>
+        </div>
+
+        <div>
+            <span>Snapshot status</span>
+            <strong id="national-snapshot-status">--</strong>
+        </div>
+
+    </div>
+
+    <p id="national-message"
+       class="national-notice"
+       role="status">
+
+        Retrieving saved national assessment...
+
+    </p>
+
+    <!-- NATIONAL STATISTICS -->
+
+    <div class="national-stat-grid">
+
+        <article class="national-card">
+
+            <i data-lucide="map-pin"></i>
+
+            <p>Monitoring Points</p>
+
+            <h3 id="national-total-points">--</h3>
+
+            <span>Configured district locations</span>
+
+        </article>
+
+        <article class="national-card">
+
+            <i data-lucide="map"></i>
+
+            <p>States & Union Territories</p>
+
+            <h3 id="national-total-states">--</h3>
+
+            <span>Configured regions</span>
+
+        </article>
+
+        <article class="national-card">
+
+            <i data-lucide="cloud-sun"></i>
+
+            <p>Weather Coverage</p>
+
+            <h3 id="national-coverage">--</h3>
+
+            <span id="national-coverage-detail">
+                Saved assessment coverage
+            </span>
+
+        </article>
+
+        <article class="national-card">
+
+            <i data-lucide="calendar-days"></i>
+
+            <p>Forecast Period</p>
+
+            <h3 id="national-forecast-days">--</h3>
+
+            <span>Requested weather outlook</span>
+
+        </article>
+
+    </div>
+
+    <!-- DISASTER CARDS -->
+
+    <div class="section-heading">
+
+        <div>
+
+            <h2>National Disaster Situation</h2>
+
+            <p>
+                Recorded events and experimental assessments
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="national-disaster-grid">
+
+        <article class="national-card national-flood">
+
+            <div class="national-card-heading">
+
+                <i data-lucide="waves"></i>
+
+                <span id="national-flood-status">--</span>
+
+            </div>
+
+            <p>Flood Outlook</p>
+
+            <h3 id="national-flood-count">--</h3>
+
+            <span>Model-associated locations</span>
+
+            <p id="national-flood-detail"
+               class="national-card-detail">--</p>
+
+        </article>
+
+        <article class="national-card national-earthquake">
+
+            <div class="national-card-heading">
+
+                <i data-lucide="activity"></i>
+
+                <span id="national-earthquake-status">--</span>
+
+            </div>
+
+            <p>Earthquake Monitoring</p>
+
+            <h3 id="national-earthquake-count">--</h3>
+
+            <span>Recorded regional earthquakes</span>
+
+            <p id="national-earthquake-detail"
+               class="national-card-detail">--</p>
+
+        </article>
+
+        <article class="national-card national-cyclone">
+
+            <div class="national-card-heading">
+
+                <i data-lucide="wind"></i>
+
+                <span id="national-cyclone-status">--</span>
+
+            </div>
+
+            <p>Cyclone Monitoring</p>
+
+            <h3 id="national-cyclone-count">--</h3>
+
+            <span>Reported regional cyclones</span>
+
+            <p id="national-cyclone-detail"
+               class="national-card-detail">--</p>
+
+        </article>
+
+        <article class="national-card national-landslide">
+
+            <div class="national-card-heading">
+
+                <i data-lucide="mountain"></i>
+
+                <span id="national-landslide-status">--</span>
+
+            </div>
+
+            <p>Landslide Outlook</p>
+
+            <h3 id="national-landslide-count">--</h3>
+
+            <span>Model-associated locations</span>
+
+            <p id="national-landslide-detail"
+               class="national-card-detail">--</p>
+
+        </article>
+
+    </div>
+
+    <!-- STRONG WIND SCREENING -->
+
+    <div class="national-wind-panel panel">
+
+        <i data-lucide="wind"></i>
+
+        <div>
+
+            <h3>Strong Wind Screening</h3>
+
+            <p>
+                Locations meeting experimental wind thresholds.
+                This does not establish cyclone activity.
+            </p>
+
+        </div>
+
+        <strong id="national-wind-count">--</strong>
+
+    </div>
+
+    <!-- NATIONAL MAP -->
+
+    <div class="panel national-panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h3>National Interactive Map</h3>
+
+                <p>
+                    Monitoring locations and disaster information
+                </p>
+
+            </div>
+
+            <i data-lucide="map"></i>
+
+        </div>
+
+        <!-- National Map Controls -->
+        <div class="national-map-controls">
+            <select id="national-map-state" aria-label="Filter monitoring points by state">
+                <option value="">All States &amp; UTs</option>
+            </select>
+            <input type="search" id="national-map-search"
+                   placeholder="Search district..." aria-label="Search district">
+            <button id="national-map-reset" class="primary-button" type="button">
+                <i data-lucide="rotate-ccw"></i> Reset Map
+            </button>
+        </div>
+
+        <!-- Map Layer Controls -->
+        <div class="national-map-layers">
+            <label>
+                <input type="checkbox" data-national-layer="monitoring" checked>
+                <span class="national-map-dot monitoring"></span>
+                Monitoring Points
+            </label>
+            <label>
+                <input type="checkbox" data-national-layer="flood" checked>
+                <span class="national-map-dot flood"></span>
+                Flood Outlook
+            </label>
+            <label>
+                <input type="checkbox" data-national-layer="earthquake" checked>
+                <span class="national-map-dot earthquake"></span>
+                Recorded Earthquakes
+            </label>
+            <label>
+                <input type="checkbox" data-national-layer="cyclone" checked>
+                <span class="national-map-dot cyclone"></span>
+                Cyclone Reports
+            </label>
+            <label>
+                <input type="checkbox" data-national-layer="landslide" checked>
+                <span class="national-map-dot landslide"></span>
+                Landslide Outlook
+            </label>
+            <label>
+                <input type="checkbox" data-national-layer="strong_wind" checked>
+                <span class="national-map-dot strong-wind"></span>
+                Strong Wind Screening
+            </label>
+        </div>
+
+        <!-- Actual Leaflet Map -->
+        <div id="national-map" class="national-leaflet-map"></div>
+
+        <div class="national-map-footer">
+            <p id="national-map-info">Loading monitoring network...</p>
+            <p id="national-map-status" role="status">Loading map data...</p>
+        </div>
+
+        <p class="national-muted">
+            Monitoring markers represent district sample locations.
+            Disaster markers may represent recorded events, experimental outlooks
+            or potential exposure. They are not official emergency warnings.
+        </p>
+
+    </div>
+
+    <!-- NATIONAL AI SUMMARY -->
+
+    <div class="panel national-panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h3>AI National Disaster Summary</h3>
+
+                <p>Powered by Gemini AI</p>
+
+            </div>
+
+            <i data-lucide="sparkles"></i>
+
+        </div>
+
+        <button id="national-ai-button"
+                class="primary-button"
+                type="button"
+                disabled>
+
+            <i data-lucide="sparkles"></i>
+
+            Generate AI Summary
+
+        </button>
+
+        <div id="national-ai-answer"
+             class="national-ai-answer"
+             aria-live="polite">
+
+            Generate an explanation of the latest
+            available national assessment.
+
+        </div>
+
+        <p id="national-ai-meta"
+           class="national-muted"></p>
+
+        <p class="national-muted">
+            AI-generated explanations may contain errors.
+            Follow official emergency guidance.
+        </p>
+
+    </div>
+
+    <!-- STATE-WISE COVERAGE -->
+
+    <div class="panel national-panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h3>State-wise Monitoring Coverage</h3>
+
+                <p>
+                    Configured locations and saved weather coverage
+                </p>
+
+            </div>
+
+        </div>
+
+        <input type="search"
+               id="national-state-search"
+               class="national-search"
+               placeholder="Search state or union territory..."
+               aria-label="Search states">
+
+        <div class="national-table-wrapper">
+
+            <table class="national-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>State / UT</th>
+
+                        <th>Configured Points</th>
+
+                        <th>Weather Available</th>
+
+                        <th>Coverage</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="national-state-table">
+
+                    <tr>
+                        <td colspan="4">Loading...</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="national-notice">
+
+        <strong>Important limitations</strong>
+
+        <p>
+            Monitoring points represent sampled district locations,
+            not complete geographical coverage. Flood and landslide
+            outlooks are experimental. Earthquakes cannot be
+            predicted by this system. Zero screening candidates
+            does not establish zero disaster risk.
+        </p>
+
+        <p>
+            Always follow official IMD, CWC, NDMA and
+            local authority instructions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= END NATIONAL MONITOR ================= -->
+
+        <!-- ================= OVERVIEW ================= -->
+
+        <section id="overview" class="section">
+
+            <div class="welcome-banner">
+
+                <div class="welcome-content">
+
+                    <span class="eyebrow">
+                        AI-POWERED DISASTER INTELLIGENCE
+                    </span>
+
+                    <h2>Stay informed. Stay prepared.</h2>
+
+                    <p>
+                        Explore weather forecasts, experimental
+                        disaster assessments and location-specific
+                        preparedness guidance.
+                    </p>
+
+                </div>
+
+                <div class="welcome-icon">
+                    <i data-lucide="shield-check"></i>
+                </div>
+
+            </div>
+
+
+            <!-- LOCATION SEARCH -->
+
+            <div class="location-panel panel">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h3>Select Location</h3>
+                        <p>Choose an area to analyze.</p>
+                    </div>
+
+                    <i data-lucide="map-pin"></i>
+
+                </div>
+
+                <form id="location-form">
+
+                    <div class="location-search">
+
+                        <i data-lucide="search"></i>
+
+                        <input type="search"
+                               id="location-input"
+                               placeholder="Search city or location..."
+                               autocomplete="off"
+                               aria-label="Search location">
+
+                        <button type="submit"
+                                class="primary-button">
+                            Search
+                        </button>
+
+                        <button type="button"
+                                id="gps-button"
+                                class="icon-button"
+                                aria-label="Use current location">
+
+                            <i data-lucide="locate-fixed"></i>
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <div id="search-results"
+                     class="search-results"
+                     hidden></div>
+
+                <div class="selected-location">
+
+                    <i data-lucide="map-pin"></i>
+
+                    <span id="selected-location-name">
+                        No location selected
+                    </span>
+
+                    <span id="selected-coordinates"></span>
+
+                </div>
+
+                <p id="location-error"
+                   class="error-message"
+                   role="alert"
+                   hidden></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WEATHER ================= -->
+
+        <section id="weather" class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Weather Overview</h2>
+                    <p>Current environmental conditions</p>
+                </div>
+
+                <span class="data-label">Open-Meteo</span>
+
+            </div>
+
+            <div class="weather-grid">
+
+                <article class="metric-card">
+
+                    <div class="metric-icon temperature">
+                        <i data-lucide="thermometer"></i>
+                    </div>
+
+                    <p>Temperature</p>
+
+                    <h3 id="temperature-value">--</h3>
+
+                    <span>Degrees Celsius</span>
+
+                </article>
+
+                <article class="metric-card">
+
+                    <div class="metric-icon humidity">
+                        <i data-lucide="droplets"></i>
+                    </div>
+
+                    <p>Humidity</p>
+
+                    <h3 id="humidity-value">--</h3>
+
+                    <span>Relative humidity</span>
+
+                </article>
+
+                <article class="metric-card">
+
+                    <div class="metric-icon rainfall">
+                        <i data-lucide="cloud-rain"></i>
+                    </div>
+
+                    <p>Precipitation</p>
+
+                    <h3 id="rainfall-value">--</h3>
+
+                    <span>Current weather value</span>
+
+                </article>
+
+                <article class="metric-card">
+
+                    <div class="metric-icon wind">
+                        <i data-lucide="wind"></i>
+                    </div>
+
+                    <p>Wind Speed</p>
+
+                    <h3 id="wind-value">--</h3>
+
+                    <span>km/h</span>
+
+                </article>
+
+                <article class="metric-card">
+
+                    <div class="metric-icon pressure">
+                        <i data-lucide="gauge"></i>
+                    </div>
+
+                    <p>Surface Pressure</p>
+
+                    <h3 id="pressure-value">--</h3>
+
+                    <span>hPa</span>
+
+                </article>
+
+            </div>
+
+            <div class="panel forecast-panel">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h3>Weather Forecast</h3>
+
+                        <p>Daily weather outlook</p>
+
+                    </div>
+
+                    <select id="forecast-days"
+                            aria-label="Forecast period">
+
+                        <option value="1">1 Day</option>
+                        <option value="3">3 Days</option>
+                        <option value="7" selected>7 Days</option>
+
+                    </select>
+
+                </div>
+
+                <div id="daily-forecast"
+                     class="daily-forecast">
+
+                    <p class="empty-state">
+                        Select a location to view the forecast.
+                    </p>
+
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="weather-chart"></canvas>
+                </div>
+
+                <p id="weather-updated"
+                   class="updated-time">
+                    No weather data loaded.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DISASTER MODULES ================= -->
+
+        <section id="disasters" class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>Disaster Assessment</h2>
+
+                    <p>
+                        Select a disaster to explore its
+                        environmental assessment.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="disaster-grid">
+
+                <!-- FLOOD -->
+
+                <button type="button"
+                        class="disaster-card flood-card active"
+                        data-disaster="flood"
+                        aria-pressed="true">
+
+                    <div class="disaster-icon">
+                        <i data-lucide="waves"></i>
+                    </div>
+
+                    <h3>Flood</h3>
+
+                    <p>
+                        Rainfall, river discharge and
+                        experimental flood classification.
+                    </p>
+
+                    <span class="card-link">
+
+                        View Assessment
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </button>
+
+
+                <!-- EARTHQUAKE -->
+
+                <button type="button"
+                        class="disaster-card earthquake-card"
+                        data-disaster="earthquake"
+                        aria-pressed="false">
+
+                    <div class="disaster-icon">
+                        <i data-lucide="activity"></i>
+                    </div>
+
+                    <h3>Earthquake</h3>
+
+                    <p>
+                        Recorded seismic activity,
+                        magnitude and regional events.
+                    </p>
+
+                    <span class="card-link">
+
+                        View Assessment
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </button>
+
+
+                <!-- CYCLONE -->
+
+                <button type="button"
+                        class="disaster-card cyclone-card"
+                        data-disaster="cyclone"
+                        aria-pressed="false">
+
+                    <div class="disaster-icon">
+                        <i data-lucide="wind"></i>
+                    </div>
+
+                    <h3>Cyclone</h3>
+
+                    <p>
+                        Active cyclone systems,
+                        track information and local weather.
+                    </p>
+
+                    <span class="card-link">
+
+                        View Assessment
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </button>
+
+
+                <!-- LANDSLIDE -->
+
+                <button type="button"
+                        class="disaster-card landslide-card"
+                        data-disaster="landslide"
+                        aria-pressed="false">
+
+                    <div class="disaster-icon">
+                        <i data-lucide="mountain"></i>
+                    </div>
+
+                    <h3>Landslide</h3>
+
+                    <p>
+                        Rainfall, estimated soil moisture
+                        and terrain conditions.
+                    </p>
+
+                    <span class="card-link">
+
+                        View Assessment
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ASSESSMENT RESULTS -->
+
+            <div class="panel assessment-panel">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h3 id="assessment-title">
+                            Flood Assessment
+                        </h3>
+
+                        <p id="assessment-subtitle">
+                            Location-based experimental assessment
+                        </p>
+
+                    </div>
+
+                    <button id="analyze-button"
+                            class="primary-button">
+
+                        <i data-lucide="scan-line"></i>
+
+                        Analyze
+
+                    </button>
+
+                </div>
+
+                <div id="assessment-loading"
+                     class="loading-state"
+                     role="status"
+                     hidden>
+
+                    <div class="spinner"></div>
+
+                    <p>Analyzing disaster conditions...</p>
+
+                </div>
+
+                <div id="assessment-summary">
+
+                    <div class="empty-state">
+
+                        <i data-lucide="chart-no-axes-combined"></i>
+
+                        <p>
+                            Select a location and run an
+                            assessment to view results.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div id="assessment-metrics"
+                     class="assessment-metrics"></div>
+
+                <div id="assessment-daily"
+                     class="table-container"></div>
+
+                <div class="chart-container">
+
+                    <canvas id="assessment-chart"></canvas>
+
+                </div>
+
+                <p id="assessment-error"
+                   class="error-message"
+                   role="alert"
+                   hidden></p>
+
+                <p id="assessment-updated"
+                   class="updated-time"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTERACTIVE MAP ================= -->
+
+        <section id="map-section" class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>Interactive Disaster Map</h2>
+
+                    <p>
+                        Explore assessment locations and
+                        available disaster information.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="panel map-panel">
+
+                <div id="disaster-map"></div>
+
+                <div class="map-footer">
+
+                    <i data-lucide="info"></i>
+
+                    <span>
+                        Map information is not an official
+                        disaster warning or evacuation boundary.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= AI ASSISTANT ================= -->
+
+        <section id="assistant" class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>AI Disaster Assistant</h2>
+
+                    <p>
+                        Ask questions about your selected
+                        location and disaster assessment.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="panel chatbot-panel">
+
+                <div class="chat-header">
+
+                    <div class="assistant-avatar">
+
+                        <i data-lucide="sparkles"></i>
+
+                    </div>
+
+                    <div class="assistant-details">
+
+                        <h3>DisasterGuard AI</h3>
+
+                        <p id="chat-context">
+                            Select a location to begin
+                        </p>
+
+                    </div>
+
+                    <button id="clear-chat"
+                            class="icon-button"
+                            aria-label="Clear conversation">
+
+                        <i data-lucide="trash-2"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- CHAT MESSAGES -->
+
+                <div id="chat-messages"
+                     class="chat-messages"
+                     role="log"
+                     aria-live="polite">
+
+                    <div class="message assistant-message">
+
+                        <div class="message-avatar">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+
+                        <div class="message-content">
+
+                            <strong>DisasterGuard AI</strong>
+
+                            <p>
+                                Hello! I can help you understand
+                                local weather forecasts, disaster
+                                assessments and safety precautions.
+                            </p>
+
+                            <p>
+                                Select your location and disaster
+                                type to get started.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUGGESTED QUESTIONS -->
+
+                <div class="suggested-questions"
+                     id="suggested-questions">
+
+                    <button type="button"
+                            class="suggestion-button"
+                            data-question="Summarize the current assessment.">
+
+                        Summarize assessment
+
+                    </button>
+
+                    <button type="button"
+                            class="suggestion-button"
+                            data-question="What are the forecast conditions tomorrow?">
+
+                        Tomorrow's outlook
+
+                    </button>
+
+                    <button type="button"
+                            class="suggestion-button"
+                            data-question="What safety precautions should I take?">
+
+                        Safety precautions
+
+                    </button>
+
+                </div>
+
+
+                <!-- CHAT INPUT -->
+
+                <form id="chat-form" class="chat-input-area">
+
+                    <textarea id="chat-input"
+                              placeholder="Ask DisasterGuard AI..."
+                              rows="1"
+                              maxlength="2000"
+                              aria-label="Ask DisasterGuard AI"
+                              required></textarea>
+
+                    <button type="submit"
+                            id="send-button"
+                            class="send-button"
+                            aria-label="Send message">
+
+                        <i data-lucide="send"></i>
+
+                    </button>
+
+                </form>
+
+                <p class="chat-disclaimer">
+
+                    AI-generated guidance may contain errors.
+                    Follow official emergency instructions.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DATA SOURCES ================= -->
+
+        <section id="sources" class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>Data Sources & Transparency</h2>
+
+                    <p>
+                        Understand the information behind
+                        each assessment.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="panel sources-panel">
+
+                <div class="source-item">
+
+                    <i data-lucide="cloud-sun"></i>
+
+                    <div>
+
+                        <h4>Open-Meteo</h4>
+
+                        <p>
+                            Weather, rainfall, river discharge,
+                            soil moisture and elevation data.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="source-item">
+
+                    <i data-lucide="activity"></i>
+
+                    <div>
+
+                        <h4>USGS</h4>
+
+                        <p>Recorded earthquake information.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="source-item">
+
+                    <i data-lucide="globe"></i>
+
+                    <div>
+
+                        <h4>GDACS</h4>
+
+                        <p>Available cyclone event and track information.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="source-item">
+
+                    <i data-lucide="book-open"></i>
+
+                    <div>
+
+                        <h4>NIDM Knowledge Base</h4>
+
+                        <p>
+                            Retrieved disaster preparedness
+                            and safety guidance.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="source-item">
+
+                    <i data-lucide="brain"></i>
+
+                    <div>
+
+                        <h4>Machine Learning & RAG</h4>
+
+                        <p>
+                            XGBoost, MiniLM embeddings,
+                            FAISS and Gemini.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <details class="model-limitations">
+
+                    <summary>Important Model Limitations</summary>
+
+                    <p>
+                        Flood and landslide classifications are
+                        experimental and are not calibrated
+                        disaster probabilities.
+                    </p>
+
+                    <p>
+                        Earthquake analysis uses recorded events
+                        and does not predict future earthquakes.
+                    </p>
+
+                    <p>
+                        Live cyclone intensity ML prediction
+                        is currently unavailable.
+                    </p>
+
+                    <p>
+                        Landslide forecasts use estimated soil
+                        moisture with unvalidated source compatibility.
+                    </p>
+
+                    <p>
+                        Always follow official warnings and
+                        local emergency authorities.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <p>
+                DisasterGuard AI &copy; 2026
+                | Academic Mini Project
+            </p>
+
+            <p>
+                Experimental Disaster Intelligence
+                and Preparedness Platform
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ================= EXTERNAL LIBRARIES ================= -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js">
+</script>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+</script>
+
+
+<!-- ================= APPLICATION SCRIPTS ================= -->
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/location.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/map.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/assessment.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/national.js"></script>
+<script src="js/national_map.js"></script>
+<script src="js/app.js"></script>
+<script src="js/notifications.js"></script>
+
+
+<script>
+    if (window.lucide) {
+        lucide.createIcons();
+    }
+</script>
+
+</body>
+
+</html>

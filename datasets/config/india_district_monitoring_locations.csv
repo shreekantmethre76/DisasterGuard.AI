@@ -1,0 +1,787 @@
+location_id,location_name,updated_district_name,state,district_lgd_code,state_lgd_code,source_object_id,latitude,longitude,region,terrain_type,monitor_flood,monitor_landslide,monitor_cyclone,coordinate_method,source
+DIST0784,Nicobars,Nicobars,Andaman & Nicobar,603,35,246,6.99871525,93.82364982606525,Andaman & Nicobar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0785,North And Middle Andaman,North And Middle Andaman,Andaman & Nicobar,632,35,250,13.228352749999999,92.95287728972643,Andaman & Nicobar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0786,South Andamans,South Andamans,Andaman & Nicobar,602,35,323,10.706411750000001,92.48908167786432,Andaman & Nicobar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0137,Alluri Sitharama Raju,Alluri Sitharama Raju,Andhra Pradesh,745,28,701,18.05921265,82.67458341677636,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0112,Anakapalli,Anakapalli,Andhra Pradesh,744,28,702,17.6710949,82.74965173193131,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0100,Ananthapuramu,Ananthapuramu,Andhra Pradesh,502,28,703,14.7241304,77.43065360175862,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0033,Annamayya,Annamayya,Andhra Pradesh,753,28,704,13.89638055,78.65340289610296,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0107,Bapatla,Bapatla,Andhra Pradesh,750,28,705,15.9335692,80.38666250483882,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0032,Chittoor,Chittoor,Andhra Pradesh,503,28,706,13.20364645,79.00370124650325,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0110,Dr. B.R. Ambedkar Konaseema,Dr. B.R. Ambedkar Konaseema,Andhra Pradesh,747,28,710,16.64361365,82.07688664989124,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0109,East Godavari,East Godavari,Andhra Pradesh,505,28,707,16.99632475,81.71584262304015,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0114,Eluru,Eluru,Andhra Pradesh,748,28,716,17.0024825,81.0886973629822,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0118,Guntur,Guntur,Andhra Pradesh,506,28,708,16.28510835,80.56984632241519,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0111,Kakinada,Kakinada,Andhra Pradesh,746,28,709,17.12011215,82.18407023756731,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0117,Krishna,Krishna,Andhra Pradesh,510,28,711,16.20984765,81.02595923876585,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0099,Kurnool,Kurnool,Andhra Pradesh,511,28,712,15.54783855,77.55416023879687,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0105,Markapuram,,Andhra Pradesh,790,28,717,15.6636798,79.22899311609385,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0098,Nandyal,Nandyal,Andhra Pradesh,755,28,713,15.5245909,78.41490883995289,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0119,Ntr,Ntr,Andhra Pradesh,749,28,714,16.816782949999997,80.25008809305366,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0120,Palnadu,Palnadu,Andhra Pradesh,751,28,715,16.323116849999998,79.69756214882469,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0779,Parvathipuram Manyam,Parvathipuram Manyam,Andhra Pradesh,743,28,726,18.75180235,83.54780397874117,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0113,Polavaram,,Andhra Pradesh,791,28,816,17.61838985,81.63364668264352,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0106,Prakasam,Prakasam,Andhra Pradesh,517,28,805,15.59699235,79.98570542513552,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0104,Sri Potti Sriramulu Nellore,Sri Potti Sriramulu Nellore,Andhra Pradesh,515,28,718,14.7171684,79.65838429823944,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0101,Sri Sathya Sai,Sri Sathya Sai,Andhra Pradesh,754,28,725,14.168049700000001,77.96403299682136,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0781,Srikakulam,Srikakulam,Andhra Pradesh,519,28,719,18.62282795,84.14736571759147,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0031,Tirupati,Tirupati,Andhra Pradesh,752,28,720,13.7796992,79.83492936202518,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0783,Visakhapatnam,Visakhapatnam,Andhra Pradesh,520,28,721,17.8052724,83.28335549614262,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0780,Vizianagaram,Vizianagaram,Andhra Pradesh,521,28,722,18.2757322,83.46627493421053,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0108,West Godavari,West Godavari,Andhra Pradesh,523,28,723,16.64425045,81.69973284729787,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0102,Y.S.R. Kadapa,Y.S.R. Kadapa,Andhra Pradesh,504,28,724,14.67084465,78.65611195256461,Andhra Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0632,Anjaw,Anjaw,Arunachal Pradesh,628,12,444,28.03655265,96.84641358501462,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0680,Bichom,Bichom,Arunachal Pradesh,787,12,776,27.3130121,92.87238004015465,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0633,Changlang,Changlang,Arunachal Pradesh,229,12,466,27.2694635,96.05941313012391,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0659,Dibang Valley,Dibang Valley,Arunachal Pradesh,230,12,471,28.8707958,95.92843051127761,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0678,East Kameng,East Kameng,Arunachal Pradesh,231,12,473,27.56494085,92.97227573159131,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0657,East Siang,East Siang,Arunachal Pradesh,232,12,655,28.06888395,95.39268223311947,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0686,Kamle,Kamle,Arunachal Pradesh,718,12,633,27.7320992,94.12904000219345,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0684,Keyi Panyor,Keyi Panyor,Arunachal Pradesh,786,12,614,27.54506875,93.69724321981971,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0683,Kra Daadi,Kra Daadi,Arunachal Pradesh,677,12,631,27.9613577,93.77789412348497,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0679,Kurung Kumey,Kurung Kumey,Arunachal Pradesh,233,12,513,27.98265925,93.16113883762091,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0651,Leparada,Leparada,Arunachal Pradesh,724,12,629,27.9173391,94.70740802845565,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0634,Lohit,Lohit,Arunachal Pradesh,234,12,517,27.971666300000003,96.19377583450506,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0638,Longding,Longding,Arunachal Pradesh,666,12,656,26.87831925,95.31672124421479,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0658,Lower Dibang Valley,Lower Dibang Valley,Arunachal Pradesh,235,12,518,28.21430215,95.87919952125378,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0652,Lower Siang,Lower Siang,Arunachal Pradesh,719,12,603,27.802413950000002,94.56797039159746,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0685,Lower Subansiri,Lower Subansiri,Arunachal Pradesh,236,12,777,27.61462745,93.86264314850044,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0635,Namsai,Namsai,Arunachal Pradesh,678,12,632,27.696730950000003,95.99816106489732,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0681,Pakke Kessang,Pakke Kessang,Arunachal Pradesh,723,12,630,27.1517597,93.06523488249465,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0682,Papum Pare,Papum Pare,Arunachal Pradesh,237,12,551,27.284703999999998,93.61650073519097,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0654,Shi Yomi,Shi Yomi,Arunachal Pradesh,725,12,628,28.68506965,94.23842564558964,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0656,Siang,Siang,Arunachal Pradesh,679,12,626,28.47759435,94.81830464036639,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0661,Tawang,Tawang,Arunachal Pradesh,238,12,589,27.6610986,91.907108527898,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0637,Tirap,Tirap,Arunachal Pradesh,239,12,592,27.032163,95.49859783937494,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0655,Upper Siang,Upper Siang,Arunachal Pradesh,240,12,594,28.74735015,95.02500456049168,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0660,Upper Subansiri,Upper Subansiri,Arunachal Pradesh,241,12,595,28.233502100000003,94.10410706514602,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0677,West Kameng,West Kameng,Arunachal Pradesh,242,12,602,27.31789005,92.44540384804066,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0653,West Siang,West Siang,Arunachal Pradesh,243,12,627,28.20175395,94.55724553692613,Arunachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0663,Bajali,Bajali,Assam,739,18,699,26.5068583,91.12451790836482,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0662,Baksa,Baksa,Assam,616,18,737,26.63248475,91.20407791840589,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0665,Barpeta,Barpeta,Assam,280,18,369,26.35827545,91.0583678588375,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0689,Biswanath,Biswanath,Assam,705,18,419,26.7854761,93.3096519684645,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0666,Bongaigaon,Bongaigaon,Assam,281,18,371,26.349127449999997,90.62983527063909,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0716,Cachar,Cachar,Assam,282,18,382,24.758410400000002,92.88135560329965,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0648,Charaideo,Charaideo,Assam,708,18,418,27.07015845,95.06500054658879,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0664,Chirang,Chirang,Assam,612,18,370,26.645247750000003,90.62942472006827,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0674,Darrang,Darrang,Assam,283,18,696,26.4289966,92.00441100619933,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0650,Dhemaji,Dhemaji,Assam,284,18,378,27.59395815,94.72469621342671,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0611,Dhubri,Dhubri,Assam,285,18,400,26.131460349999998,90.12513016818698,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0649,Dibrugarh,Dibrugarh,Assam,286,18,380,27.3980966,94.99631915866775,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0718,Dima Hasao,Dima Hasao,Assam,299,18,376,25.39847115,93.07686900549947,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0667,Goalpara,Goalpara,Assam,287,18,401,26.04784635,90.59895950674131,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0690,Golaghat,Golaghat,Assam,288,18,381,26.312505899999998,93.99323544409881,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0715,Hailakandi,Hailakandi,Assam,289,18,384,24.50779775,92.63037567595578,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0719,Hojai,Hojai,Assam,709,18,421,25.96318375,92.97931311107556,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0646,Jorhat,Jorhat,Assam,290,18,368,26.65026805,94.26966504685528,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0669,Kamrup,Kamrup,Assam,291,18,179,26.13946845,91.22275083286047,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0670,Kamrup Metro,Kamrup Metro,Assam,618,18,374,26.1260105,91.86257809609634,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0691,Karbi Anglong,Karbi Anglong,Assam,292,18,423,26.07135925,93.45140863212382,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0612,Kokrajhar,Kokrajhar,Assam,294,18,202,26.4945776,90.1357609639838,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0687,Lakhimpur,Lakhimpur,Assam,295,18,695,27.1706584,94.18703876165009,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0688,Majuli,Majuli,Assam,706,18,420,26.97386565,94.28372936865141,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0673,Marigaon,Marigaon,Assam,296,18,375,26.28904995,92.29112783843576,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0675,Nagaon,Nagaon,Assam,297,18,137,26.33093385,92.75293622158537,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0668,Nalbari,Nalbari,Assam,298,18,372,26.35651815,91.39984472471916,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0647,Sivasagar,Sivasagar,Assam,300,18,379,26.993785250000002,94.64721299171276,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0676,Sonitpur,Sonitpur,Assam,301,18,377,26.7638093,92.65078540657953,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0584,South Salmara Mancachar,South Salmara Mancachar,Assam,707,18,422,25.760445150000002,89.89387270602367,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0714,Sribhumi,Sribhumi,Assam,293,18,383,24.582934,92.37130262684917,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0671,Tamulpur,Tamulpur,Assam,756,18,740,26.642951500000002,91.62288609576737,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0636,Tinsukia,Tinsukia,Assam,302,18,110,27.5971784,95.56689609321047,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0672,Udalguri,Udalguri,Assam,617,18,373,26.699572250000003,92.04406913237034,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0720,West Karbi Anglong,West Karbi Anglong,Assam,710,18,424,25.85253065,92.58724305547918,Assam,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0601,Araria,Araria,Bihar,188,10,445,26.26510125,87.36994367279917,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0538,Arwal,Arwal,Bihar,611,10,446,25.18128315,84.65966477186029,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0540,Aurangabad,Aurangabad,Bihar,189,10,447,24.8030294,84.4111255082698,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0595,Banka,Banka,Bihar,190,10,449,24.8315397,86.81395482299385,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0554,Begusarai,Begusarai,Bihar,191,10,454,25.5125434,86.08833684963128,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0596,Bhagalpur,Bhagalpur,Bihar,192,10,456,25.28632555,87.13032161334195,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0537,Bhojpur,Bhojpur,Bihar,193,10,459,25.4497124,84.56345312907547,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0534,Buxar,Buxar,Bihar,194,10,463,25.504483399999998,84.10965771726364,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0617,Darbhanga,Darbhanga,Bihar,195,10,468,26.082989949999998,86.03249509324232,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0539,Gaya,Gaya,Bihar,196,10,481,24.679502749999997,85.0115529341324,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0623,Gopalganj,Gopalganj,Bihar,197,10,483,26.4213291,84.37386765440331,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0558,Jamui,Jamui,Bihar,198,10,496,24.7558505,86.30083305473485,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0547,Jehanabad,Jehanabad,Bihar,199,10,492,25.15295785,85.00650426458421,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0531,Kaimur (Bhabua),Kaimur (Bhabua),Bihar,200,10,455,24.97606295,83.57623562896559,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0597,Katihar,Katihar,Bihar,201,10,503,25.5586421,87.64571962485962,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0556,Khagaria,Khagaria,Bihar,202,10,504,25.4930513,86.69822644137813,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0607,Kishanganj,Kishanganj,Bihar,203,10,509,26.29841435,87.94667148301295,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0552,Lakhisarai,Lakhisarai,Bihar,204,10,515,25.154393849999998,86.17449589670395,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0599,Madhepura,Madhepura,Bihar,205,10,520,25.7806118,86.93647530783664,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0616,Madhubani,Madhubani,Bihar,206,10,521,26.3503076,86.22964236520482,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0557,Munger,Munger,Bihar,207,10,533,25.2202864,86.51614835791698,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0620,Muzaffarpur,Muzaffarpur,Bihar,208,10,535,26.1482548,85.3316096785584,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0550,Nalanda,Nalanda,Bihar,209,10,538,25.211599,85.44846114993567,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0546,Nawada,Nawada,Bihar,210,10,543,24.8171715,85.5177800589385,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0622,Pashchim Champaran,Pashchim Champaran,Bihar,211,10,553,27.05195325,84.33494130094883,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0549,Patna,Patna,Bihar,212,10,557,25.4680538,85.19528522597071,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0621,Purbi Champaran,Purbi Champaran,Bihar,213,10,560,26.63888085,84.89917867261494,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0598,Purnia,Purnia,Bihar,214,10,561,25.7758723,87.4087666694604,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0541,Rohtas,Rohtas,Bihar,215,10,567,24.93938345,84.02061079222193,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0555,Saharsa,Saharsa,Bihar,216,10,569,25.83307565,86.61437508111757,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0553,Samastipur,Samastipur,Bihar,217,10,570,25.77478845,85.867231389952,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0536,Saran,Saran,Bihar,218,10,572,25.9214451,84.775973127605,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0551,Sheikhpura,Sheikhpura,Bihar,219,10,576,25.12516535,85.81614057957452,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0619,Sheohar,Sheohar,Bihar,220,10,577,26.49342335,85.27175608137802,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0618,Sitamarhi,Sitamarhi,Bihar,221,10,580,26.5712894,85.60057858312165,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0624,Siwan,Siwan,Bihar,222,10,581,26.13144285,84.3900653595409,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0600,Supaul,Supaul,Bihar,223,10,586,26.2768089,86.79596143977405,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0548,Vaishali,Vaishali,Bihar,224,10,598,25.74917025,85.39721640385531,Bihar,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0328,Chandigarh,Chandigarh,Chandigarh,44,4,77,30.730854100000002,76.78422074586383,Chandigarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0142,Balod,Balod,Chhattisgarh,646,22,38,20.7277756,81.1440571911318,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0148,Balodabazar-Bhatapara,Balodabazar-Bhatapara,Chhattisgarh,644,22,39,21.5730297,82.29953260743804,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0528,Balrampur-Ramanujganj,Balrampur-Ramanujganj,Chhattisgarh,649,22,40,23.62842815,83.48099728979275,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0141,Bastar,Bastar,Chhattisgarh,374,22,754,19.1243758,81.82253270236481,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0151,Bemetara,Bemetara,Chhattisgarh,650,22,52,21.67820715,81.4414062887252,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0132,Bijapur,Bijapur,Chhattisgarh,636,22,61,18.768957399999998,80.73951186180625,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0518,Bilaspur,Bilaspur,Chhattisgarh,375,22,63,22.163961999999998,82.13662802942943,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0135,Dakshin Bastar Dantewada,Dakshin Bastar Dantewada,Chhattisgarh,376,22,95,18.805316849999997,81.4255669595135,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0143,Dhamtari,Dhamtari,Chhattisgarh,377,22,103,20.5350824,81.7157653973909,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0150,Durg,Durg,Chhattisgarh,378,22,114,21.1967401,81.40049190634551,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0144,Gariyaband,Gariyaband,Chhattisgarh,645,22,130,20.429246,82.25290869300275,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0515,Gaurela-Pendra-Marwahi,Gaurela-Pendra-Marwahi,Chhattisgarh,734,22,64,22.831282549999997,81.95887321112511,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0147,Janjgir-Champa,Janjgir-Champa,Chhattisgarh,379,22,765,21.986716649999998,82.55316587153357,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0522,Jashpur,Jashpur,Chhattisgarh,380,22,167,22.77025555,83.97096764701624,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0516,Kabeerdham,Kabeerdham,Chhattisgarh,382,22,176,22.1150326,81.24729155816117,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0152,Khairagarh-Chhuikhadan-Gandai,Khairagarh-Chhuikhadan-Gandai,Chhattisgarh,759,22,749,21.5294919,80.94832376865284,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0140,Kondagaon,Kondagaon,Chhattisgarh,643,22,205,19.70911275,81.76389936311818,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0519,Korba,Korba,Chhattisgarh,383,22,208,22.519886300000003,82.63519211446074,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0511,Korea,Korea,Chhattisgarh,384,22,751,23.4764123,82.47822100231289,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0146,Mahasamund,Mahasamund,Chhattisgarh,385,22,220,21.192051300000003,82.48881182467466,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0512,Manendragarh-Chirmiri-Bharatpur MCB,Manendragarh-Chirmiri-Bharatpur(M C B),Chhattisgarh,760,22,209,23.43149915,82.16283485182038,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0157,Mohla-Manpur-Ambagarh Chouki,Mohla-Manpur-Ambagarh Chouki,Chhattisgarh,761,22,750,20.4947425,80.79965929676551,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0517,Mungeli,Mungeli,Chhattisgarh,647,22,236,22.243921299999997,81.65410645088016,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0131,Narayanpur,Narayanpur,Chhattisgarh,637,22,241,19.5873792,81.11410424188453,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0520,Raigarh,Raigarh,Chhattisgarh,386,22,273,22.235550699999997,83.35402499484577,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0149,Raipur,Raipur,Chhattisgarh,387,22,274,21.2830233,81.8175855272554,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0155,Rajnandgaon,Rajnandgaon,Chhattisgarh,388,22,276,21.06844495,80.79685226200722,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0768,Sakti,Sakti,Chhattisgarh,762,22,753,21.926852750000002,82.96507154197491,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0769,Sarangarh-Bilaigarh,Sarangarh-Bilaigarh,Chhattisgarh,763,22,752,21.54306715,83.1264346040937,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0134,Sukma,Sukma,Chhattisgarh,642,22,329,18.28005955,81.31336922496536,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0510,Surajpur,Surajpur,Chhattisgarh,648,22,332,23.3570755,82.97573324297828,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0521,Surguja,Surguja,Chhattisgarh,389,22,333,22.94631015,83.1658585492483,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0156,Uttar Bastar Kanker,Uttar Bastar Kanker,Chhattisgarh,381,22,182,20.13241695,80.98594826211311,Chhattisgarh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0199,Dadra And Nagar Haveli,Dadra And Nagar Haveli,"Dadra,Nagar Haveli,Daman & Diu",465,38,778,20.204326000000002,73.0066531667986,"Dadra,Nagar Haveli,Daman & Diu",Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0201,Daman,Daman,"Dadra,Nagar Haveli,Daman & Diu",463,38,92,20.416776300000002,72.84581474698788,"Dadra,Nagar Haveli,Daman & Diu",Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0224,Diu,Diu,"Dadra,Nagar Haveli,Daman & Diu",464,38,779,20.72130085,70.93431842904025,"Dadra,Nagar Haveli,Daman & Diu",Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0422,Central,Central,Delhi,77,7,840,28.64456355,77.15931915391172,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0421,Central North,Central North,Delhi,796,7,842,28.6962192,77.14278829922719,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0426,East,East,Delhi,78,7,831,28.62215845,77.29956109680452,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0424,New Delhi,New Delhi,Delhi,79,7,835,28.5994991,77.17294272757908,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0420,North,North,Delhi,80,7,836,28.732202649999998,77.19594332737078,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0419,North East,North East,Delhi,81,7,829,28.72215005,77.26109377186768,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0417,North West,North West,Delhi,82,7,837,28.703633099999998,77.05123976832607,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0423,Old Delhi,Central,Delhi,795,7,841,28.66563445,77.20036899447369,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0418,Outer North,Outer North,Delhi,794,7,828,28.7686873,77.04536423493741,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0428,South,South,Delhi,83,7,833,28.49463205,77.1833789790467,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0425,South East,South East,Delhi,670,7,832,28.5662504,77.25646419740585,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0415,South West,South West,Delhi,84,7,834,28.58551815,76.97850832784849,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0416,West,West,Delhi,85,7,838,28.64690365,77.0282454118558,Delhi,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0220,Kushavati,South Goa,Goa,793,30,325,15.1956384,74.17703377557109,Goa,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0221,North Goa,North Goa,Goa,551,30,252,15.6031036,73.9969327444818,Goa,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0219,South Goa,South Goa,Goa,552,30,818,15.3371057,73.99361156732971,Goa,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0237,Ahmedabad,Ahmedabad,Gujarat,438,24,2,22.73977935,72.29563798253537,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0225,Amreli,Amreli,Gujarat,439,24,428,21.417918649999997,71.21601814429877,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0244,Anand,Anand,Gujarat,440,24,3,22.420302300000003,72.71729759761584,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0242,Arvalli,Arvalli,Gujarat,672,24,24,23.48432165,73.39865997551163,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0266,Banas Kantha,Banas Kantha,Gujarat,441,24,783,24.269635299999997,72.5286211565707,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0197,Bharuch,Bharuch,Gujarat,442,24,8,21.82081635,72.97502425201426,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0198,Bhavnagar,Bhavnagar,Gujarat,443,24,7,21.56304195,71.90709561192415,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0236,Botad,Botad,Gujarat,676,24,432,22.046709749999998,71.66896169930108,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0246,Chhotaudepur,Chhotaudepur,Gujarat,668,24,81,22.2224795,73.77790536943522,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0248,Dahod,Dahod,Gujarat,445,24,90,22.919409899999998,74.13427251978064,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0191,Dangs,Dangs,Gujarat,444,24,94,20.788990849999998,73.7090636276466,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0228,Devbhumi Dwarka,Devbhumi Dwarka,Gujarat,674,24,4,22.1392269,69.42876397572692,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0240,Gandhinagar,Gandhinagar,Gujarat,446,24,435,23.281952500000003,72.65363085325484,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0223,Gir Somnath,Gir Somnath,Gujarat,675,24,134,20.9298957,70.76219215097922,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0232,Jamnagar,Jamnagar,Gujarat,447,24,5,22.27954055,70.1263103011516,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0226,Junagadh,Junagadh,Gujarat,448,24,175,21.30683405,70.45634712984415,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0231,Kachchh,Kachchh,Gujarat,449,24,6,23.73119785,69.84490572864564,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0243,Kheda,Kheda,Gujarat,450,24,433,22.8532503,72.99535862253666,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0239,Mahesana,Mahesana,Gujarat,451,24,434,23.57054665,72.4565094369833,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0254,Mahisagar,Mahisagar,Gujarat,669,24,221,23.191298449999998,73.66444674771684,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0234,Morbi,Morbi,Gujarat,673,24,1,22.8097504,70.82694732591833,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0195,Narmada,Narmada,Gujarat,452,24,242,21.73926245,73.62633605153627,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0202,Navsari,Navsari,Gujarat,453,24,10,20.82963325,73.03291293462536,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0247,Panch Mahals,Panch Mahals,Gujarat,454,24,260,22.69780985,73.59806821441484,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0238,Patan,Patan,Gujarat,455,24,436,23.773753,71.67962609424515,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0227,Porbandar,Porbandar,Gujarat,456,24,429,21.603445,69.85312197991988,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0233,Rajkot,Rajkot,Gujarat,457,24,430,22.069288,71.02886864120667,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0241,Sabar Kantha,Sabar Kantha,Gujarat,458,24,287,23.8685606,73.0137102108192,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0196,Surat,Surat,Gujarat,459,24,9,21.19171725,72.96086988311609,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0235,Surendranagar,Surendranagar,Gujarat,460,24,431,22.82513945,71.62097359358216,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0192,Tapi,Tapi,Gujarat,641,24,334,21.18873215,73.55560928432195,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0245,Vadodara,Vadodara,Gujarat,461,24,350,22.317945549999997,73.30486742678025,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0200,Valsad,Valsad,Gujarat,462,24,11,20.435531349999998,73.14599130267825,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0230,Vav-Tharad,Vav-Tharad,Gujarat,789,24,780,24.305072600000003,71.65439955170045,Gujarat,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0330,Ambala,Ambala,Haryana,58,6,442,30.343438149999997,76.95024922000226,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0409,Bhiwani,Bhiwani,Haryana,59,6,458,28.7322013,75.89337784482922,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0408,Charkhi Dadri,Charkhi Dadri,Haryana,701,6,621,28.60012825,76.11258116274979,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0427,Faridabad,Faridabad,Haryana,60,6,746,28.35712065,77.3265246594494,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0404,Fatehabad,Fatehabad,Haryana,61,6,476,29.5359209,75.57529014661358,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0429,Gurugram,Gurugram,Haryana,62,6,485,28.37015525,76.94146218642294,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0406,Hansi,Hansi,Haryana,792,6,817,29.186618199999998,76.10118895967369,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0405,Hisar,Hisar,Haryana,63,6,488,29.2395909,75.63306857684276,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0413,Jhajjar,Jhajjar,Haryana,64,6,497,28.598018,76.65110858981761,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0407,Jind,Jind,Haryana,65,6,498,29.45011805,76.23501534811885,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0403,Kaithal,Kaithal,Haryana,66,6,499,29.8533642,76.468776990303,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0402,Karnal,Karnal,Haryana,67,6,502,29.70481835,76.9156546950215,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0331,Kurukshetra,Kurukshetra,Haryana,68,6,512,30.06067015,76.76310528278856,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0411,Mahendragarh,Mahendragarh,Haryana,69,6,524,28.13306605,76.16809083377811,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0431,Nuh,Nuh,Haryana,604,6,528,27.99399095,77.04148029381415,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0430,Palwal,Palwal,Haryana,619,6,549,28.059881,77.32236382593214,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0327,Panchkula,Panchkula,Haryana,70,6,700,30.69959375,76.98763267517991,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0400,Panipat,Panipat,Haryana,71,6,550,29.3477847,76.88705392753955,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0412,Rewari,Rewari,Haryana,72,6,565,28.2180521,76.58132631839945,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0414,Rohtak,Rohtak,Haryana,73,6,566,28.89039125,76.58711210446812,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0279,Sirsa,Sirsa,Haryana,74,6,579,29.60764125,74.90221903544808,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0401,Sonipat,Sonipat,Haryana,75,6,583,29.0414186,76.92271495329447,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0332,Yamunanagar,Yamunanagar,Haryana,76,6,604,30.21596045,77.32593349679703,Haryana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0323,Bilaspur,Bilaspur,Himachal Pradesh,15,2,65,31.402392300000002,76.64066690768863,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0343,Chamba,Chamba,Himachal Pradesh,16,2,73,32.6923507,76.1629315574975,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0324,Hamirpur,Hamirpur,Himachal Pradesh,17,2,144,31.65398655,76.54036329970963,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0344,Kangra,Kangra,Himachal Pradesh,18,2,181,32.07592345,76.30002187634477,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0338,Kinnaur,Kinnaur,Himachal Pradesh,19,2,506,31.586936950000002,78.33159798506472,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0340,Kullu,Kullu,Himachal Pradesh,20,2,213,31.87779605,77.45054863135178,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0341,Lahaul And Spiti,Lahaul And Spiti,Himachal Pradesh,21,2,514,32.50197905,77.57973116644092,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0325,Mandi,Mandi,Himachal Pradesh,22,2,226,31.65166165,77.00925418842219,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0339,Shimla,Shimla,Himachal Pradesh,23,2,307,31.23966155,77.71266314761016,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0333,Sirmaur,Sirmaur,Himachal Pradesh,24,2,316,30.698976000000002,77.44977710090845,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0326,Solan,Solan,Himachal Pradesh,25,2,319,31.053461650000003,76.84479306965349,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0320,Una,Una,Himachal Pradesh,26,2,346,31.58294875,76.23598107018944,Himachal Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0289,Anantnag,Anantnag,Jammu & Kashmir,1,1,388,33.80959425,75.27824900167978,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0287,Bandipora,Bandipora,Jammu & Kashmir,623,1,403,34.54127695,74.9453379106727,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0285,Baramulla,Baramulla,Jammu & Kashmir,3,1,389,34.17263585,74.313161122836,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0291,Budgam,Budgam,Jammu & Kashmir,2,1,402,33.90542925,74.62368254749654,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0347,Doda,Doda,Jammu & Kashmir,4,1,416,33.13572155,75.60210460329183,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0288,Ganderbal,Ganderbal,Jammu & Kashmir,626,1,404,34.25388955,74.95802504307775,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0298,Jammu,Jammu,Jammu & Kashmir,5,1,613,32.76947735,74.92202297786064,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0346,Kathua,Kathua,Jammu & Kashmir,7,1,390,32.5829868,75.6104364071584,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0348,Kishtwar,Kishtwar,Jammu & Kashmir,620,1,415,33.61653965,75.87988439145508,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0292,Kulgam,Kulgam,Jammu & Kashmir,622,1,405,33.654075199999994,74.65408552081428,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0283,Kupwara,Kupwara,Jammu & Kashmir,8,1,406,34.519417700000005,74.22175712133324,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0299,Mirpur,,Jammu & Kashmir,,1,385,33.232076199999995,73.82131580409943,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0284,Muzaffarabad,,Jammu & Kashmir,,1,386,34.54155365,73.68394592680357,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0301,Poonch,Poonch,Jammu & Kashmir,10,1,387,33.76877575,74.01454854255087,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0290,Pulwama,Pulwama,Jammu & Kashmir,11,1,407,33.947751749999995,75.0405518451503,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0300,Rajouri,Rajouri,Jammu & Kashmir,12,1,408,33.26711805,74.35147425163895,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0295,Ramban,Ramban,Jammu & Kashmir,621,1,409,33.296047349999995,75.17060126287825,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0294,Reasi,Reasi,Jammu & Kashmir,627,1,410,33.206033399999995,74.85673583250927,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0297,Samba,Samba,Jammu & Kashmir,624,1,417,32.5754832,75.12127840793895,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0293,Shopian,Shopian,Jammu & Kashmir,625,1,411,33.72424855,74.77826798881708,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0286,Srinagar,Srinagar,Jammu & Kashmir,13,1,412,34.116890549999994,74.79020468367015,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0296,Udhampur,Udhampur,Jammu & Kashmir,14,1,391,32.9140347,75.32860916344643,Jammu & Kashmir,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0562,Bokaro,Bokaro,Jharkhand,322,20,67,23.69822255,85.99201445181603,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0543,Chatra,Chatra,Jharkhand,323,20,78,24.09688235,84.86751260390407,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0594,Deoghar,Deoghar,Jharkhand,324,20,728,24.33128345,86.71901080121789,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0560,Dhanbad,Dhanbad,Jharkhand,325,20,104,23.8448164,86.46377032042932,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0593,Dumka,Dumka,Jharkhand,326,20,112,24.315911550000003,87.27643702630264,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0568,East Singhbum,East Singhbum,Jharkhand,327,20,269,22.613416649999998,86.38328766596271,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0530,Garhwa,Garhwa,Jharkhand,328,20,129,24.05284425,83.65449495843552,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0559,Giridih,Giridih,Jharkhand,329,20,135,24.33158315,86.15937708539764,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0590,Godda,Godda,Jharkhand,330,20,136,24.86435325,87.2990560345071,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0525,Gumla,Gumla,Jharkhand,331,20,141,23.15880635,84.46147697020345,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0544,Hazaribagh,Hazaribagh,Jharkhand,332,20,154,24.0880386,85.49523749890373,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0572,Jamtara,Jamtara,Jharkhand,333,20,166,23.981023299999997,86.9243828043816,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0565,Khunti,Khunti,Jharkhand,606,20,198,22.929050250000003,85.2822698812447,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0545,Koderma,Koderma,Jharkhand,334,20,766,24.542187900000002,85.69369013725091,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0527,Latehar,Latehar,Jharkhand,335,20,217,23.68689225,84.49931964536111,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0526,Lohardaga,Lohardaga,Jharkhand,336,20,218,23.4769704,84.70035743482069,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0591,Pakur,Pakur,Jharkhand,337,20,256,24.532975,87.59533444162508,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0542,Palamu,Palamu,Jharkhand,338,20,258,24.2181136,84.17574307629557,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0563,Ramgarh,Ramgarh,Jharkhand,607,20,279,23.69237615,85.52228359300732,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0564,Ranchi,Ranchi,Jharkhand,339,20,282,23.299994,85.37516524107932,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0586,Sahebganj,Sahebganj,Jharkhand,340,20,290,25.0321413,87.692348049717,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0567,Saraikela Kharsawan,Saraikela Kharsawan,Jharkhand,341,20,295,22.8230505,85.91987884229641,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0524,Simdega,Simdega,Jharkhand,342,20,314,22.588871400000002,84.54689667892691,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0566,West Singhbhum,West Singhbhum,Jharkhand,343,20,262,22.42823655,85.53274079870343,Jharkhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0078,Bagalkote,Bagalkote,Karnataka,524,29,29,16.29010545,75.58087144341519,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0075,Ballari,Ballari,Karnataka,528,29,36,15.347770650000001,76.80525783380352,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0214,Belagavi,Belagavi,Karnataka,527,29,741,16.15808905,74.88875522068375,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0035,Bengaluru Rural,Bengaluru Rural,Karnataka,526,29,53,13.18257525,77.33950554542592,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0067,Bengaluru South,Bengaluru South,Karnataka,631,29,280,12.7201026,77.31785068482013,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0038,Bengaluru Urban,Bengaluru Urban,Karnataka,525,29,54,12.94530565,77.55225630190762,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0176,Bidar,Bidar,Karnataka,529,29,730,18.02072595,77.24862544050009,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0055,Chamarajanagar,Chamarajanagar,Karnataka,531,29,72,11.95448315,77.10678371244384,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0034,Chikkaballapura,Chikkaballapura,Karnataka,630,29,82,13.5898509,77.78225683548644,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0071,Chikkamagaluru,Chikkamagaluru,Karnataka,532,29,83,13.405869899999999,75.63875801157945,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0074,Chitradurga,Chitradurga,Karnataka,533,29,84,14.3063024,76.52871761151718,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0002,Dakshina Kannada,Dakshina Kannada,Karnataka,534,29,91,12.822683300000001,75.22677106092613,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0072,Davanagere,Davanagere,Karnataka,535,29,97,14.2558835,75.83034209165376,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0215,Dharwad,Dharwad,Karnataka,536,29,107,15.3707296,75.13328673460543,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0077,Gadag,Gadag,Karnataka,537,29,126,15.41599415,75.68151720515792,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0070,Hassan,Hassan,Karnataka,539,29,151,13.030185249999999,76.17449676658171,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0216,Haveri,Haveri,Karnataka,540,29,153,14.71802675,75.387306575,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0081,Kalaburagi,Kalaburagi,Karnataka,538,29,177,17.24061255,76.77015817079318,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0065,Kodagu,Kodagu,Karnataka,541,29,201,12.38283095,75.66430104655927,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0036,Kolar,Kolar,Karnataka,542,29,203,13.1799271,78.26673209045998,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0076,Koppal,Koppal,Karnataka,543,29,206,15.57482375,76.3118493692591,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0068,Mandya,Mandya,Karnataka,544,29,729,12.6368939,76.72754771427819,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0066,Mysuru,Mysuru,Karnataka,545,29,238,12.197052750000001,76.61209526216054,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0083,Raichur,Raichur,Karnataka,546,29,272,16.05471945,76.90090263541688,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0217,Shivamogga,Shivamogga,Karnataka,547,29,308,14.05586575,75.23817897450326,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0069,Tumakuru,Tumakuru,Karnataka,548,29,340,13.4192512,76.88100044465654,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0001,Udupi,Udupi,Karnataka,549,29,343,13.52700705,74.87313917521969,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0218,Uttara Kannada,Uttara Kannada,Karnataka,550,29,349,14.72507305,74.64070030190364,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0073,Vijayanagara,Vijayanagara,Karnataka,738,29,694,14.94340335,76.0451155655258,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0079,Vijayapura,Vijayapura,Karnataka,530,29,353,16.81441485,75.89338562286864,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0082,Yadgir,Yadgir,Karnataka,635,29,361,16.5738899,76.92502366867541,Karnataka,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0006,Alappuzha,Alappuzha,Kerala,554,32,14,9.500804800000001,76.41294630684175,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0058,Ernakulam,Ernakulam,Kerala,555,32,120,10.0455985,76.49788848651887,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0008,Idukki,Idukki,Kerala,556,32,156,9.815569799999999,76.99928545595496,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0064,Kannur,Kannur,Kerala,557,32,184,11.9881149,75.54611964757291,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0003,Kasaragod,Kasaragod,Kerala,558,32,189,12.4199226,75.19071629472796,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0010,Kollam,Kollam,Kerala,559,32,204,8.9675215,76.85810005284355,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0007,Kottayam,Kottayam,Kerala,560,32,211,9.6288293,76.64475677137466,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0061,Kozhikode,Kozhikode,Kerala,561,32,212,11.46486875,75.89152743883041,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0062,Malappuram,Malappuram,Kerala,562,32,224,11.107135249999999,76.10962432552157,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0059,Palakkad,Palakkad,Kerala,563,32,257,10.786595649999999,76.47371423637193,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0005,Pathanamthitta,Pathanamthitta,Kerala,564,32,263,9.277056850000001,76.9725990915727,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0009,Thiruvananthapuram,Thiruvananthapuram,Kerala,565,32,336,8.577594099999999,77.04978523617407,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0060,Thrissur,Thrissur,Kerala,566,32,337,10.47881255,76.27316823577365,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0063,Wayanad,Wayanad,Kerala,567,32,354,11.71512215,76.12666138859375,Kerala,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0342,Kargil,Kargil,Ladakh,6,37,414,33.80768095,76.43800905962439,Ladakh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0349,Leh Ladakh,Leh Ladakh,Ladakh,9,37,413,34.7120976,78.24794532503824,Ladakh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0004,Lakshadweep District,Lakshadweep District,Lakshadweep,553,31,215,10.811652,73.6767164582925,Lakshadweep,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0471,Agar-Malwa,Agar-Malwa,Madhya Pradesh,667,23,12,23.93505955,76.14512414593051,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0249,Alirajpur,Alirajpur,Madhya Pradesh,639,23,16,22.28595245,74.35456282607561,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0514,Anuppur,Anuppur,Madhya Pradesh,390,23,23,23.0346179,81.75102551563023,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0460,Ashoknagar,Ashoknagar,Madhya Pradesh,391,23,25,24.618609499999998,77.87869828577024,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0153,Balaghat,Balaghat,Madhya Pradesh,392,23,33,21.8611589,80.3237104768576,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0188,Barwani,Barwani,Madhya Pradesh,393,23,50,21.751424800000002,74.89159566675349,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0162,Betul,Betul,Madhya Pradesh,394,23,55,21.8797472,77.87536507259225,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0454,Bhind,Bhind,Madhya Pradesh,395,23,59,26.3518828,78.68631887730044,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0477,Bhopal,Bhopal,Madhya Pradesh,396,23,60,23.4839759,77.39285071526717,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0186,Burhanpur,Burhanpur,Madhya Pradesh,397,23,70,21.3348229,76.37088588697031,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0490,Chhatarpur,Chhatarpur,Madhya Pradesh,398,23,79,24.760608949999998,79.67817759088484,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0482,Chhindwara,Chhindwara,Madhya Pradesh,399,23,80,22.20718965,78.79883295930742,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0489,Damoh,Damoh,Madhya Pradesh,400,23,93,23.7981005,79.54193561694873,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0456,Datia,Datia,Madhya Pradesh,401,23,96,25.86355005,78.63320384995802,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0474,Dewas,Dewas,Madhya Pradesh,402,23,101,22.8057498,76.294040773288,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0250,Dhar,Dhar,Madhya Pradesh,403,23,105,22.578657200000002,75.22586367245644,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0484,Dindori,Dindori,Madhya Pradesh,404,23,111,22.9070871,80.88469235570068,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0467,Guna,Guna,Madhya Pradesh,406,23,142,24.5001772,77.26009596851605,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0443,Gwalior,Gwalior,Madhya Pradesh,407,23,143,26.0287495,78.15706538653372,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0475,Harda,Harda,Madhya Pradesh,408,23,148,22.24279725,77.11791731666993,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0473,Indore,Indore,Madhya Pradesh,410,23,158,22.71081185,75.8076917540085,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0488,Jabalpur,Jabalpur,Madhya Pradesh,411,23,159,23.2230231,79.9825641560163,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0251,Jhabua,Jhabua,Madhya Pradesh,412,23,169,22.88696515,74.72432486327068,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0487,Katni,Katni,Madhya Pradesh,413,23,191,23.717639300000002,80.26101812940934,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0185,Khandwa (East Nimar),Khandwa (East Nimar),Madhya Pradesh,405,23,119,21.9769779,76.56753443408948,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0187,Khargone (West Nimar),Khargone (West Nimar),Madhya Pradesh,414,23,359,21.9544729,75.75212476982438,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0500,MAUGANJ,MAUGANJ,Madhya Pradesh,766,23,773,24.7144477,81.93931594107784,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0498,Maihar,Maihar,Madhya Pradesh,784,23,771,24.243754,81.04469120055973,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0485,Mandla,Mandla,Madhya Pradesh,415,23,227,22.687107400000002,80.58163411525186,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0259,Mandsaur,Mandsaur,Madhya Pradesh,416,23,228,24.262878999999998,75.38576734327422,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0442,Morena,Morena,Madhya Pradesh,417,23,235,26.3849794,77.8612721274346,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0476,Narmadapuram,Narmadapuram,Madhya Pradesh,409,23,155,22.60028325,77.92698480384354,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0481,Narsimhapur,Narsimhapur,Madhya Pradesh,418,23,243,22.93455595,79.08678489806229,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0260,Neemuch,Neemuch,Madhya Pradesh,419,23,247,24.62956865,75.18257661011046,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0457,Niwari,Niwari,Madhya Pradesh,722,23,427,25.3123936,78.66832127726025,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0161,Pandhurna,Pandhurna,Madhya Pradesh,785,23,772,21.68770495,78.66197623227225,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0497,Panna,Panna,Madhya Pradesh,420,23,261,24.44989305,80.14627227486437,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0479,Raisen,Raisen,Madhya Pradesh,421,23,275,23.2675909,78.17271344991482,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0470,Rajgarh,Rajgarh,Madhya Pradesh,422,23,277,23.87167065,76.77447033719486,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0252,Ratlam,Ratlam,Madhya Pradesh,423,23,283,23.5028568,74.954985117955,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0501,Rewa,Rewa,Madhya Pradesh,424,23,285,24.7560845,81.3810574170246,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0480,Sagar,Sagar,Madhya Pradesh,425,23,288,23.808307550000002,78.75825398721975,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0496,Satna,Satna,Madhya Pradesh,426,23,296,24.6954445,80.77703483122085,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0468,Sehore,Sehore,Madhya Pradesh,427,23,298,23.115004149999997,77.06653558236647,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0483,Seoni,Seoni,Madhya Pradesh,428,23,299,22.2748109,79.72025222428486,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0513,Shahdol,Shahdol,Madhya Pradesh,429,23,302,23.6530718,81.43031910833862,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0469,Shajapur,Shajapur,Madhya Pradesh,430,23,304,23.41710015,76.60747942907905,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0462,Sheopur,Sheopur,Madhya Pradesh,431,23,306,25.74992665,76.9212944875333,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0461,Shivpuri,Shivpuri,Madhya Pradesh,432,23,309,25.374121549999998,77.82788661720404,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0499,Sidhi,Sidhi,Madhya Pradesh,433,23,312,24.211268699999998,81.70004154154752,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0509,Singrauli,Singrauli,Madhya Pradesh,638,23,315,24.2431343,82.3827672091869,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0458,Tikamgarh,Tikamgarh,Madhya Pradesh,434,23,338,24.85521045,79.0472546279449,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0472,Ujjain,Ujjain,Madhya Pradesh,435,23,344,23.29350685,75.62576282211029,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0486,Umaria,Umaria,Madhya Pradesh,436,23,345,23.64318365,80.94190777719564,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0478,Vidisha,Vidisha,Madhya Pradesh,437,23,352,23.84630035,77.83702093017993,Madhya Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0209,Ahilyanagar,Ahilyanagar,Maharashtra,466,27,438,19.16253005,74.85808750580328,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0184,Akola,Akola,Maharashtra,467,27,439,20.7614452,77.19196551736582,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0163,Amravati,Amravati,Maharashtra,468,27,441,21.1541262,77.64478159396077,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0179,Beed,Beed,Maharashtra,470,27,460,18.992214099999998,75.9101017805113,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0159,Bhandara,Bhandara,Maharashtra,471,27,457,21.12251855,79.79459523400595,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0182,Buldhana,Buldhana,Maharashtra,472,27,462,20.56357825,76.40870429948129,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0158,Chandrapur,Chandrapur,Maharashtra,473,27,465,20.0969288,79.50416669372801,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0189,Chhatrapati Sambhajinagar,Chhatrapati Sambhajinagar,Maharashtra,469,27,448,20.0230436,75.15062513930715,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0178,Dharashiv,Dharashiv,Maharashtra,488,27,547,18.169534249999998,76.11711385840725,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0193,Dhule,Dhule,Maharashtra,474,27,470,21.1311871,74.48996457777395,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0130,Gadchiroli,Gadchiroli,Maharashtra,475,27,480,19.7575378,80.16312504642863,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0154,Gondia,Gondia,Maharashtra,476,27,482,21.1453529,80.26825498811831,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0174,Hingoli,Hingoli,Maharashtra,477,27,487,19.6198643,77.18889124283689,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0181,Jalgaon,Jalgaon,Maharashtra,478,27,494,20.8423318,75.52655628408026,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0180,Jalna,Jalna,Maharashtra,479,27,767,19.9189471,75.86927692400175,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0213,Kolhapur,Kolhapur,Maharashtra,480,27,510,16.461906499999998,74.08924734177084,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0177,Latur,Latur,Maharashtra,481,27,516,18.354964600000002,76.7548809294817,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0206,Mumbai,Mumbai,Maharashtra,482,27,532,18.973218199999998,72.82643008596077,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0204,Mumbai Suburban,Mumbai Suburban,Maharashtra,483,27,585,19.12420695,72.89491014211758,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0160,Nagpur,Nagpur,Maharashtra,484,27,537,21.1527118,79.0144578674326,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0173,Nanded,Nanded,Maharashtra,485,27,540,19.09337945,77.48284740545284,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0194,Nandurbar,Nandurbar,Maharashtra,486,27,541,21.5139354,74.54106040641638,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0190,Nashik,Nashik,Maharashtra,487,27,542,20.225209800000002,74.10391813647789,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0205,Palghar,Palghar,Maharashtra,665,27,548,19.7573055,73.08650736369667,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0175,Parbhani,Parbhani,Maharashtra,489,27,552,19.290192,76.60191408758217,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0208,Pune,Pune,Maharashtra,490,27,559,18.645125,73.92112468249258,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0207,Raigad,Raigad,Maharashtra,491,27,563,18.49300365,73.13898634502115,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0222,Ratnagiri,Ratnagiri,Maharashtra,492,27,768,17.28254575,73.47280444847232,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0210,Sangli,Sangli,Maharashtra,493,27,571,17.1723804,74.58586346215588,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0211,Satara,Satara,Maharashtra,494,27,574,17.63591435,74.29810071725186,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0212,Sindhudurg,Sindhudurg,Maharashtra,495,27,578,16.1355117,73.65343330870334,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0080,Solapur,Solapur,Maharashtra,496,27,582,17.84987845,75.27671384632748,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0203,Thane,Thane,Maharashtra,497,27,590,19.3591702,73.3685007589736,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0165,Wardha,Wardha,Maharashtra,498,27,600,20.82653715,78.61275355094396,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0183,Washim,Washim,Maharashtra,499,27,601,20.28717,77.23705427396949,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0164,Yavatmal,Yavatmal,Maharashtra,500,27,605,20.06423625,78.35666469529275,Maharashtra,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0704,Bishnupur,Bishnupur,Manipur,252,14,66,24.52306155,93.79228401526777,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0707,Chandel,Chandel,Manipur,253,14,76,24.1623453,93.97106998561947,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0709,Churachandpur,Churachandpur,Manipur,254,14,87,24.27832255,93.67142687776924,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0701,Imphal East,Imphal East,Manipur,255,14,425,24.8527154,94.0101277613625,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0703,Imphal West,Imphal West,Manipur,256,14,157,24.7989564,93.85994005677776,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0711,Jiribam,Jiribam,Manipur,713,14,426,24.70427105,93.11099807547279,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0708,Kakching,Kakching,Manipur,711,14,620,24.39229855,93.87803746765987,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0748,Kamjong,Kamjong,Manipur,717,14,593,24.79054095,94.39273911876549,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0702,Kangpokpi,Kangpokpi,Manipur,712,14,619,24.9710761,94.10201973714135,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0710,Noney,Noney,Manipur,714,14,616,24.67044645,93.48738025208334,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0712,Pherzawl,Pherzawl,Manipur,715,14,617,24.36894205,93.25086404736311,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0700,Senapati,Senapati,Manipur,257,14,575,25.391156799999997,94.14790084899246,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0699,Tamenglong,Tamenglong,Manipur,258,14,587,25.06407555,93.53112951321074,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0706,Tengnoupal,Tengnoupal,Manipur,716,14,618,24.3773168,94.24780609667609,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0705,Thoubal,Thoubal,Manipur,259,14,591,24.618251299999997,93.9960685135934,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0749,Ukhrul,Ukhrul,Manipur,260,14,507,25.28772685,94.46082586101517,Manipur,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0727,East Garo Hills,East Garo Hills,Meghalaya,273,17,117,25.614815049999997,90.63557332978425,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0717,East Jaintia Hills,East Jaintia Hills,Meghalaya,657,17,200,25.24997245,92.4829321785869,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0722,East Khasi Hills,East Khasi Hills,Meghalaya,274,17,118,25.4065561,91.82897241425246,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0723,Eastern West Khasi Hills,Eastern West Khasi Hills,Meghalaya,740,17,736,25.61787865,91.56493626689937,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0726,North Garo Hills,North Garo Hills,Meghalaya,656,17,397,25.8574337,90.70185720745013,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0724,Ri Bhoi,Ri Bhoi,Meghalaya,276,17,393,25.8744668,91.85560605762649,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0728,South Garo Hills,South Garo Hills,Meghalaya,277,17,324,25.349446999999998,90.57813329874205,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0582,South West Garo Hills,South West Garo Hills,Meghalaya,663,17,396,25.43857565,89.99509983533191,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0729,South West Khasi Hills,South West Khasi Hills,Meghalaya,658,17,395,25.3095985,91.32463188143652,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0583,West Garo Hills,West Garo Hills,Meghalaya,278,17,357,25.6063421,90.20371644373341,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0721,West Jaintia Hills,West Jaintia Hills,Meghalaya,275,17,398,25.436181150000003,92.2921145045087,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0725,West Khasi Hills,West Khasi Hills,Meghalaya,279,17,358,25.57743655,91.08134497388944,Meghalaya,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0743,Aizawl,Aizawl,Mizoram,261,15,399,23.86584315,92.90186686891779,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0746,Champhai,Champhai,Mizoram,262,15,697,23.196966250000003,93.27120254717974,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0740,Hnahthial,Hnahthial,Mizoram,726,15,690,22.95635585,93.01526623343534,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0745,Khawzawl,Khawzawl,Mizoram,728,15,698,23.4994278,93.14409749852038,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0713,Kolasib,Kolasib,Mizoram,263,15,365,24.1835166,92.71211747820789,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0738,Lawngtlai,Lawngtlai,Mizoram,264,15,363,22.36868725,92.73112205544399,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0741,Lunglei,Lunglei,Mizoram,265,15,367,22.9521644,92.63421275481119,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0742,Mamit,Mamit,Mizoram,266,15,366,23.755661,92.45069128385367,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0744,Saitual,Saitual,Mizoram,727,15,733,23.87799285,93.1859417888717,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0747,Serchhip,Serchhip,Mizoram,268,15,364,23.3032375,92.84507601590235,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0739,Siaha,Siaha,Mizoram,267,15,291,22.28719595,93.01308322310803,Mizoram,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0695,Chumoukedima,Chumoukedima,Nagaland,758,13,606,25.7616598,93.78393646717602,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0697,Dimapur,Dimapur,Nagaland,244,13,739,25.908704,93.74247089833258,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0752,Kiphire,Kiphire,Nagaland,614,13,608,25.8060024,94.85638709389002,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0694,Kohima,Kohima,Nagaland,245,13,607,25.720582999999998,94.1041180562558,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0639,Longleng,Longleng,Nagaland,615,13,615,26.58413325,94.80471341804704,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0751,Meluri,Meluri,Nagaland,788,13,508,25.6407241,94.71597728844449,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0644,Mokokchung,Mokokchung,Nagaland,246,13,610,26.470898849999998,94.50858794683096,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0640,Mon,Mon,Nagaland,247,13,611,26.66026925,94.9997489041101,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0696,Niuland,Niuland,Nagaland,764,13,747,25.85033595,93.91984951673824,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0641,Noklak,Noklak,Nagaland,736,13,691,26.10749805,95.05798178423044,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0698,Peren,Peren,Nagaland,613,13,472,25.4500311,93.60006109456526,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0750,Phek,Phek,Nagaland,248,13,775,25.66932805,94.33419153931717,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0642,Shamator,Shamator,Nagaland,765,13,748,26.133596349999998,94.93653445375205,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0693,Tseminyu,Tseminyu,Nagaland,757,13,738,25.9405264,94.16666688563174,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0643,Tuensang,Tuensang,Nagaland,249,13,612,26.219309350000003,94.73557799519511,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0692,Wokha,Wokha,Nagaland,250,13,530,26.2414541,94.19052426791353,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0645,Zunheboto,Zunheboto,Nagaland,251,13,609,26.01277735,94.51194534344873,Nagaland,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0765,Angul,Angul,Odisha,344,21,22,21.10377175,84.95462852393257,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0772,Balangir,Balangir,Odisha,345,21,34,20.609697099999998,83.1666464294749,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0753,Balasore,Balasore,Odisha,346,21,35,21.5211905,86.87978359163019,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0770,Bargarh,Bargarh,Odisha,347,21,46,21.23342975,83.56706438861488,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0755,Bhadrak,Bhadrak,Odisha,348,21,57,20.9845276,86.59544325283883,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0774,Boudh,Boudh,Odisha,349,21,362,20.63998665,83.99756734659437,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0761,Cuttack,Cuttack,Odisha,350,21,89,20.370969600000002,85.46634219886255,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0764,Deogarh,Deogarh,Odisha,351,21,99,21.44757705,84.71696832225327,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0759,Dhenkanal,Dhenkanal,Odisha,352,21,108,20.835456,85.60157135308948,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0776,Gajapati,Gajapati,Odisha,353,21,127,19.1972724,84.19031277717667,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0775,Ganjam,Ganjam,Odisha,354,21,128,19.610354899999997,84.70660380613057,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0757,Jagatsinghapur,Jagatsinghapur,Odisha,355,21,160,20.18480465,86.34340651903184,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0758,Jajpur,Jajpur,Odisha,356,21,163,20.87514045,86.12207974984932,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0767,Jharsuguda,Jharsuguda,Odisha,357,21,172,21.80204045,84.0158473875237,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0777,Kalahandi,Kalahandi,Odisha,358,21,178,19.826186749999998,83.04074433743034,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0773,Kandhamal,Kandhamal,Odisha,359,21,180,20.1314672,84.07892763060832,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0756,Kendrapara,Kendrapara,Odisha,360,21,193,20.54781905,86.53550748521528,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0763,Keonjhar,Keonjhar,Odisha,361,21,194,21.589579800000003,85.66808286525227,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0760,Khordha,Khordha,Odisha,362,21,196,20.05415725,85.50203427235115,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0138,Koraput,Koraput,Odisha,363,21,207,18.724027550000002,82.60866704078748,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0136,Malkangiri,Malkangiri,Odisha,364,21,225,18.27579515,81.95367373109383,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0754,Mayurbhanj,Mayurbhanj,Odisha,365,21,231,21.9161493,86.39646929328119,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0139,Nabarangpur,Nabarangpur,Odisha,366,21,239,19.6098094,82.29917805151976,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0762,Nayagarh,Nayagarh,Odisha,367,21,244,20.239345,85.05084286616952,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0145,Nuapada,Nuapada,Odisha,368,21,255,20.54047415,82.52833116091381,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0782,Puri,Puri,Odisha,369,21,270,19.8351352,85.6871051068322,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0778,Rayagada,Rayagada,Odisha,370,21,284,19.44254415,83.58752167575597,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0766,Sambalpur,Sambalpur,Odisha,371,21,292,21.555674850000003,84.15290294175426,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0771,Sonepur,Sonepur,Odisha,372,21,328,20.8527005,83.8517964345364,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0523,Sundargarh,Sundargarh,Odisha,373,21,331,22.06030845,83.93612465521323,Odisha,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0021,Karaikal,Karaikal,Puducherry,598,34,187,10.91561325,79.8063444835347,Puducherry,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0103,Puducherry,Puducherry,Puducherry,600,34,268,11.9221065,79.79494803948069,Puducherry,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0305,Amritsar,Amritsar,Punjab,27,3,443,31.7683482,74.83152911468055,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0312,Barnala,Barnala,Punjab,605,3,452,30.3716802,75.5039886995367,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0311,Bathinda,Bathinda,Punjab,28,3,453,30.178719700000002,75.04726352869082,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0310,Faridkot,Faridkot,Punjab,29,3,475,30.6014507,74.79501756894368,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0315,Fatehgarh Sahib,Fatehgarh Sahib,Punjab,30,3,477,30.663404149999998,76.38030001704635,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0303,Fazilka,Fazilka,Punjab,651,3,478,30.31980395,74.12171939597229,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0309,Ferozepur,Ferozepur,Punjab,31,3,479,30.8751301,74.65246285765625,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0306,Gurdaspur,Gurdaspur,Punjab,32,3,484,31.9037264,75.22755867008682,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0319,Hoshiarpur,Hoshiarpur,Punjab,33,3,489,31.6092203,75.84642353484941,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0318,Jalandhar,Jalandhar,Punjab,34,3,493,31.29207465,75.56801040399748,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0307,Kapurthala,Kapurthala,Punjab,35,3,500,31.385723300000002,75.30508408993134,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0316,Ludhiana,Ludhiana,Punjab,36,3,519,30.789406999999997,75.82697237096326,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0317,Malerkotla,Malerkotla,Punjab,737,3,731,30.53539665,75.909304788387,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0278,Mansa,Mansa,Punjab,37,3,526,29.87609305,75.488971158222,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0308,Moga,Moga,Punjab,38,3,529,30.7877554,75.15935898836224,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0345,Pathankot,Pathankot,Punjab,662,3,555,32.302407450000004,75.6591718461247,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0314,Patiala,Patiala,Punjab,41,3,556,30.209446550000003,76.34019014534017,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0322,Rupnagar,Rupnagar,Punjab,42,3,568,31.09185215,76.52884260357465,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0329,S.A.S Nagar,S.A.S Nagar,Punjab,608,3,573,30.648369099999996,76.74153539473544,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0313,Sangrur,Sangrur,Punjab,43,3,742,30.136106050000002,75.85318870683506,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0321,Shahid Bhagat Singh Nagar,Shahid Bhagat Singh Nagar,Punjab,40,3,544,31.12696895,76.15989884152029,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0302,Sri Muktsar Sahib,Sri Muktsar Sahib,Punjab,39,3,531,30.28671615,74.52622341443077,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0304,Tarn Taran,Tarn Taran,Punjab,609,3,588,31.3212396,74.84163355139026,Punjab,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0273,Ajmer,Ajmer,Rajasthan,86,8,774,26.33172755,74.71726736797879,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0434,Alwar,Alwar,Rajasthan,87,8,18,27.41431195,76.61712756074883,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0268,Balotra,Balotra,Rajasthan,775,8,760,25.844194,72.22167494986772,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0253,Banswara,Banswara,Rajasthan,88,8,44,23.49181415,74.35005560399765,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0466,Baran,Baran,Rajasthan,89,8,47,24.92076235,76.68235832379426,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0229,Barmer,Barmer,Rajasthan,90,8,49,25.58164705,71.19253533236271,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0272,Beawar,Beawar,Rajasthan,774,8,759,26.05423955,74.20311543242144,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0433,Bharatpur,Bharatpur,Rajasthan,91,8,769,27.024430449999997,77.29238721273046,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0262,Bhilwara,Bhilwara,Rajasthan,92,8,58,25.47090845,74.69632964819496,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0281,Bikaner,Bikaner,Rajasthan,93,8,764,28.11627935,73.11049226521736,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0463,Bundi,Bundi,Rajasthan,94,8,69,25.4378034,75.73718712708782,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0261,Chittorgarh,Chittorgarh,Rajasthan,95,8,86,24.71665755,74.47226510477074,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0276,Churu,Churu,Rajasthan,96,8,88,28.2054945,74.6916141605735,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0440,Dausa,Dausa,Rajasthan,97,8,727,26.80547255,76.44513706345421,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0432,Deeg,Deeg,Rajasthan,767,8,755,27.5085955,77.20599268399934,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0444,Dholpur,Dholpur,Rajasthan,98,8,109,26.65331125,77.62363341939943,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0274,Didwana-Kuchaman,Didwana-Kuchaman,Rajasthan,768,8,756,27.13260555,74.77353209621047,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0255,Dungarpur,Dungarpur,Rajasthan,99,8,113,23.67352785,73.81643826424997,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0280,Ganganagar,Ganganagar,Rajasthan,100,8,199,29.46174765,73.58535239452584,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0277,Hanumangarh,Hanumangarh,Rajasthan,101,8,146,29.3657182,74.2987844186137,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0437,Jaipur,Jaipur,Rajasthan,102,8,161,26.979200499999997,75.71288924575575,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0282,Jaisalmer,Jaisalmer,Rajasthan,103,8,162,27.02719615,70.77785156938239,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0267,Jalore,Jalore,Rajasthan,104,8,165,25.209501000000003,72.31844293141391,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0465,Jhalawar,Jhalawar,Rajasthan,105,8,170,24.313441,76.52215095520523,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0410,Jhunjhunu,Jhunjhunu,Rajasthan,106,8,173,28.07967815,75.5422729361895,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0270,Jodhpur,Jodhpur,Rajasthan,107,8,174,26.41304625,72.96793344660848,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0441,Karauli,Karauli,Rajasthan,108,8,188,26.516052000000002,77.05776640292231,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0435,Khairthal-Tijara,Khairthal-Tijara,Rajasthan,770,8,757,27.94518915,76.66770804399684,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0464,Kota,Kota,Rajasthan,109,8,210,25.194926,75.99955196943648,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0436,Kotputli-Behror,Kotputli-Behror,Rajasthan,782,8,762,27.7146926,76.26308740621684,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0271,Nagaur,Nagaur,Rajasthan,110,8,763,26.988447,73.73983426702358,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0264,Pali,Pali,Rajasthan,111,8,259,25.4543939,73.4186460792045,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0269,Phalodi,Phalodi,Rajasthan,772,8,758,27.07845215,72.58056420491666,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0258,Pratapgarh,Pratapgarh,Rajasthan,629,8,266,24.0230238,74.62445790405665,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0263,Rajsamand,Rajsamand,Rajasthan,112,8,278,25.28989395,73.82462514435093,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0256,Salumbar,Salumbar,Rajasthan,777,8,761,24.1877338,73.94057351147565,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0439,Sawai Madhopur,Sawai Madhopur,Rajasthan,113,8,297,26.2295608,76.30418270652572,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0275,Sikar,Sikar,Rajasthan,114,8,313,27.66260175,75.02744568258147,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0265,Sirohi,Sirohi,Rajasthan,115,8,317,24.8111862,72.82985366557041,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0438,Tonk,Tonk,Rajasthan,116,8,339,26.122279900000002,75.66344975006083,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0257,Udaipur,Udaipur,Rajasthan,117,8,341,24.45364675,73.40655559334442,Rajasthan,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0615,Gangtok,Gangtok,Sikkim,225,11,116,27.2974545,88.55562056292808,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0604,Gyalshing,Gyalshing,Sikkim,228,11,355,27.42348705,88.18144806416909,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0602,Mangan,Mangan,Sikkim,226,11,249,27.7468704,88.52116766188692,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0603,Namchi,Namchi,Sikkim,227,11,322,27.3042096,88.38018934099554,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0614,Pakyong,Pakyong,Sikkim,741,11,734,27.23355815,88.68704789715667,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0605,Soreng,Soreng,Sikkim,742,11,735,27.181978049999998,88.1948779660454,Sikkim,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0045,Ariyalur,Ariyalur,Tamil Nadu,610,33,657,11.15289215,79.25899880661143,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0027,Chengalpattu,Chengalpattu,Tamil Nadu,730,33,658,12.6132801,80.00416627358965,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0025,Chennai,Chennai,Tamil Nadu,568,33,659,13.04382975,80.22093262928023,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0057,Coimbatore,Coimbatore,Tamil Nadu,569,33,660,10.813201549999999,77.0817337395576,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0024,Cuddalore,Cuddalore,Tamil Nadu,570,33,661,11.5202775,79.33840992710978,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0039,Dharmapuri,Dharmapuri,Tamil Nadu,571,33,662,12.14486065,78.11329141565422,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0050,Dindigul,Dindigul,Tamil Nadu,572,33,663,10.426567899999998,77.81599123994027,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0052,Erode,Erode,Tamil Nadu,573,33,664,11.418697349999999,77.3305302406325,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0043,Kallakurichi,Kallakurichi,Tamil Nadu,729,33,665,11.7921207,79.05058991517683,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0026,Kancheepuram,Kancheepuram,Tamil Nadu,574,33,770,12.79405615,79.77415196997737,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0011,Kanniyakumari,Kanniyakumari,Tamil Nadu,575,33,666,8.32851965,77.35444171794205,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0049,Karur,Karur,Tamil Nadu,576,33,667,10.82186705,78.38397937481868,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0037,Krishnagiri,Krishnagiri,Tamil Nadu,577,33,689,12.51505255,78.01000018094318,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0016,Madurai,Madurai,Tamil Nadu,578,33,668,9.93633905,78.0076663025186,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0023,Mayiladuthurai,Mayiladuthurai,Tamil Nadu,735,33,693,11.191322,79.6964234861847,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0020,Nagapattinam,Nagapattinam,Tamil Nadu,579,33,692,10.60185085,79.7608967167013,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0053,Namakkal,Namakkal,Tamil Nadu,580,33,670,11.30548565,78.11864878345716,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0044,Perambalur,Perambalur,Tamil Nadu,581,33,671,11.289732950000001,78.92993465589254,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0047,Pudukkottai,Pudukkottai,Tamil Nadu,582,33,744,10.2918249,78.8172770361289,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0019,Ramanathapuram,Ramanathapuram,Tamil Nadu,583,33,672,9.519355350000001,78.6500726442078,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0029,Ranipet,Ranipet,Tamil Nadu,731,33,673,12.919364649999999,79.40772824857876,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0054,Salem,Salem,Tamil Nadu,584,33,674,11.647353899999999,78.21086363183396,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0018,Sivaganga,Sivaganga,Tamil Nadu,585,33,675,9.96487905,78.72042817119208,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0014,Tenkasi,Tenkasi,Tamil Nadu,733,33,677,9.09187255,77.47563318450182,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0046,Thanjavur,Thanjavur,Tamil Nadu,586,33,743,10.6596795,79.1980643229288,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0056,The Nilgiris,The Nilgiris,Tamil Nadu,587,33,669,11.4457236,76.69748741121455,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0015,Theni,Theni,Tamil Nadu,588,33,676,9.86877935,77.42228423985898,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0030,Thiruvallur,Thiruvallur,Tamil Nadu,589,33,683,13.2547555,80.05391262197031,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0022,Thiruvarur,Thiruvarur,Tamil Nadu,590,33,678,10.64912025,79.49976228222683,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0012,Thoothukkudi,Thoothukkudi,Tamil Nadu,594,33,685,8.846453499999999,77.99311898758856,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0048,Tiruchirappalli,Tiruchirappalli,Tamil Nadu,591,33,679,10.85103915,78.72681982230965,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0013,Tirunelveli,Tirunelveli,Tamil Nadu,592,33,680,8.5494304,77.57994407981676,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0040,Tirupathur,Tirupathur,Tamil Nadu,732,33,682,12.5844276,78.62522081081106,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0051,Tiruppur,Tiruppur,Tamil Nadu,634,33,681,10.7914533,77.53489511679962,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0042,Tiruvannamalai,Tiruvannamalai,Tamil Nadu,593,33,684,12.4292374,78.99980842439913,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0041,Vellore,Vellore,Tamil Nadu,595,33,686,12.90190805,79.06060266351406,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0028,Viluppuram,Viluppuram,Tamil Nadu,596,33,687,12.12508745,79.60071833733275,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0017,Virudhunagar,Virudhunagar,Tamil Nadu,597,33,688,9.493498500000001,77.8635285768818,Tamil Nadu,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0166,Adilabad,Adilabad,Telangana,501,36,437,19.54456555,78.60921580071178,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0115,Bhadradri Kothagudem,Bhadradri Kothagudem,Telangana,690,36,505,17.71475595,80.56813967456627,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0125,Hanumakonda,Hanumakonda,Telangana,686,36,745,18.03582815,79.43951199760569,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0092,Hyderabad,Hyderabad,Telangana,507,36,491,17.390188199999997,78.46132288547935,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0168,Jagitial,Jagitial,Telangana,681,36,652,18.8138632,78.92748933848611,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0094,Jangoan,Jangoan,Telangana,689,36,648,17.72629115,79.25927634609974,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0126,Jayashankar Bhupalapally,Jayashankar Bhupalapally,Telangana,687,36,650,18.50243795,79.95844843701367,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0084,Jogulamba Gadwal,Jogulamba Gadwal,Telangana,695,36,625,16.10006335,77.73334633952187,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0172,Kamareddy,Kamareddy,Telangana,685,36,637,18.3082099,78.05439391794184,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0124,Karimnagar,Karimnagar,Telangana,508,36,501,18.4040423,79.27798096852709,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0116,Khammam,Khammam,Telangana,509,36,646,17.170505900000002,80.40688083091132,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0129,Kumuram Bheem Asifabad,Kumuram Bheem Asifabad,Telangana,699,36,634,19.3232033,79.41001543080166,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0122,Mahabubabad,Mahabubabad,Telangana,688,36,647,17.720676949999998,80.05461517753224,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0086,Mahabubnagar,Mahabubnagar,Telangana,512,36,522,16.6921071,77.94963679863261,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0128,Mancherial,Mancherial,Telangana,684,36,635,18.96759895,79.52648475992149,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0090,Medak,Medak,Telangana,513,36,654,17.94031355,78.22259241615009,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0093,Medchal Malkajgiri,Medchal Malkajgiri,Telangana,700,36,643,17.5342624,78.52558859003771,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0133,Mulugu,Mulugu,Telangana,720,36,599,18.3135262,80.3218127780505,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0097,Nagarkurnool,Nagarkurnool,Telangana,694,36,639,16.42029805,78.65583915495971,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0096,Nalgonda,Nalgonda,Telangana,514,36,539,16.8581834,79.21723633838775,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0087,Narayanpet,Narayanpet,Telangana,721,36,641,16.690662850000002,77.61180292772436,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0167,Nirmal,Nirmal,Telangana,680,36,636,19.09298095,78.39609251964936,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0171,Nizamabad,Nizamabad,Telangana,516,36,545,18.726326800000002,78.19211163370551,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0127,Peddapalli,Peddapalli,Telangana,682,36,651,18.621163099999997,79.49301075469691,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0170,Rajanna Sircilla,Rajanna Sircilla,Telangana,683,36,653,18.42424185,78.76181234159999,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0091,Ranga Reddy,Ranga Reddy,Telangana,518,36,564,17.13410285,78.39613448853154,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0089,Sangareddy,Sangareddy,Telangana,691,36,638,17.856779,77.73254879008388,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0169,Siddipet,Siddipet,Telangana,692,36,527,18.0462628,78.9146838930791,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0121,Suryapet,Suryapet,Telangana,696,36,645,17.08026135,79.79305682139486,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0088,Vikarabad,Vikarabad,Telangana,698,36,642,17.24317805,77.73582160686047,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0085,Wanaparthy,Wanaparthy,Telangana,693,36,640,16.2845821,77.98586409890571,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0123,Warangal,Warangal,Telangana,522,36,649,17.8649562,79.7977712083637,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0095,Yadadri Bhuvanagiri,Yadadri Bhuvanagiri,Telangana,697,36,644,17.42807035,79.09069053508703,Telangana,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0732,Dhalai,Dhalai,Tripura,269,16,102,23.823457249999997,91.97001576527677,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0734,Gomati,Gomati,Tripura,654,16,138,23.4263863,91.61395678127046,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0735,Khowai,Khowai,Tripura,652,16,197,23.954433350000002,91.64124114082314,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0731,North Tripura,North Tripura,Tripura,270,16,253,24.09164325,92.24363672843182,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0737,Sepahijala,Sepahijala,Tripura,653,16,300,23.531785399999997,91.30089328713362,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0733,South Tripura,South Tripura,Tripura,271,16,326,23.1819464,91.64163925859151,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0730,Unakoti,Unakoti,Tripura,655,16,348,24.2019138,92.0463091690384,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0736,West Tripura,West Tripura,Tripura,272,16,360,23.91862505,91.38745981181442,Tripura,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0448,Agra,Agra,Uttar Pradesh,118,9,13,27.07549335,77.89109517771647,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0446,Aligarh,Aligarh,Uttar Pradesh,119,9,15,27.8755528,78.1357516573769,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0357,Ambedkar Nagar,Ambedkar Nagar,Uttar Pradesh,121,9,19,26.4045941,82.60651542266064,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0360,Amethi,Amethi,Uttar Pradesh,640,9,20,26.346274049999998,81.62520390649198,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0389,Amroha,Amroha,Uttar Pradesh,154,9,21,28.7581784,78.28358089391236,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0372,Auraiya,Auraiya,Uttar Pradesh,122,9,26,26.65582145,79.51607566959635,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0359,Ayodhya,Ayodhya,Uttar Pradesh,140,9,106,26.63846575,82.05812949513604,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0628,Azamgarh,Azamgarh,Uttar Pradesh,123,9,27,26.02363905,83.02931047687315,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0399,Baghpat,Baghpat,Uttar Pradesh,124,9,31,29.037477850000002,77.3062736595316,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0364,Bahraich,Bahraich,Uttar Pradesh,125,9,32,27.7314512,81.48252905481417,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0535,Ballia,Ballia,Uttar Pradesh,126,9,37,25.87457775,84.12100553778271,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0353,Balrampur,Balrampur,Uttar Pradesh,127,9,41,27.4476988,82.39562446515757,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0493,Banda,Banda,Uttar Pradesh,128,9,43,25.44385365,80.55952371281752,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0362,Bara Banki,Bara Banki,Uttar Pradesh,129,9,45,26.942140600000002,81.38560869842297,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0376,Bareilly,Bareilly,Uttar Pradesh,130,9,48,28.45823445,79.40474517998476,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0356,Basti,Basti,Uttar Pradesh,131,9,51,26.838708349999997,82.53509190101042,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0505,Bhadohi,Bhadohi,Uttar Pradesh,179,9,56,25.3574077,82.50029528652152,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0384,Bijnor,Bijnor,Uttar Pradesh,132,9,62,29.40691355,78.48240675039551,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0386,Budaun,Budaun,Uttar Pradesh,133,9,28,28.0649367,79.04383198989238,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0391,Bulandshahr,Bulandshahr,Uttar Pradesh,134,9,68,28.3874073,77.97437797934862,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0532,Chandauli,Chandauli,Uttar Pradesh,135,9,75,25.125735849999998,83.24980027403842,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0495,Chitrakoot,Chitrakoot,Uttar Pradesh,136,9,85,25.21713895,81.10459272134409,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0626,Deoria,Deoria,Uttar Pradesh,137,9,100,26.4242557,83.7640449785476,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0450,Etah,Etah,Uttar Pradesh,138,9,121,27.5550357,78.59922214449577,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0453,Etawah,Etawah,Uttar Pradesh,139,9,122,26.715562900000002,79.09170983360895,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0374,Farrukhabad,Farrukhabad,Uttar Pradesh,141,9,123,27.43620025,79.48947783586553,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0494,Fatehpur,Fatehpur,Uttar Pradesh,142,9,124,25.8348023,80.91545468512774,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0449,Firozabad,Firozabad,Uttar Pradesh,143,9,125,27.1941987,78.46049332335451,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0392,Gautam Buddha Nagar,Gautam Buddha Nagar,Uttar Pradesh,144,9,131,28.3697164,77.59704017343086,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0393,Ghaziabad,Ghaziabad,Uttar Pradesh,145,9,133,28.7678881,77.46039457556387,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0533,Ghazipur,Ghazipur,Uttar Pradesh,146,9,132,25.60348625,83.50758884009142,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0354,Gonda,Gonda,Uttar Pradesh,147,9,139,27.1103723,81.92389055909715,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0629,Gorakhpur,Gorakhpur,Uttar Pradesh,148,9,140,26.667351,83.36415829151383,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0491,Hamirpur,Hamirpur,Uttar Pradesh,149,9,145,25.81982145,79.86635730873502,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0390,Hapur,Hapur,Uttar Pradesh,661,9,147,28.7166767,77.89043300265203,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0366,Hardoi,Hardoi,Uttar Pradesh,150,9,149,27.336997750000002,80.09982319183257,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0447,Hathras,Hathras,Uttar Pradesh,163,9,152,27.5724557,78.11163792776263,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0371,Jalaun,Jalaun,Uttar Pradesh,151,9,164,26.10446035,79.39350518409114,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0506,Jaunpur,Jaunpur,Uttar Pradesh,152,9,168,25.7967065,82.4888992436659,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0455,Jhansi,Jhansi,Uttar Pradesh,153,9,171,25.52995715,78.65280867270678,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0373,Kannauj,Kannauj,Uttar Pradesh,155,9,183,26.9986675,79.69279462128947,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0370,Kanpur Dehat,Kanpur Dehat,Uttar Pradesh,156,9,186,26.45856395,79.85480520543226,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0368,Kanpur Nagar,Kanpur Nagar,Uttar Pradesh,157,9,185,26.44159285,80.26480946228133,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0451,Kasganj,Kasganj,Uttar Pradesh,633,9,190,27.788852749999997,78.8229700885066,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0502,Kaushambi,Kaushambi,Uttar Pradesh,158,9,192,25.5342456,81.44935673966953,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0378,Kheri,Kheri,Uttar Pradesh,159,9,195,28.18342285,80.71312719574527,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0625,Kushinagar,Kushinagar,Uttar Pradesh,160,9,214,26.92426115,83.83197597355954,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0459,Lalitpur,Lalitpur,Uttar Pradesh,161,9,216,24.70075945,78.5186007581126,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0367,Lucknow,Lucknow,Uttar Pradesh,162,9,219,26.8312463,80.9174154474697,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0492,Mahoba,Mahoba,Uttar Pradesh,165,9,222,25.36159385,79.70601096636403,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0631,Mahrajganj,Mahrajganj,Uttar Pradesh,164,9,523,27.18372625,83.4917300746657,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0452,Mainpuri,Mainpuri,Uttar Pradesh,166,9,223,27.20930715,79.06253691568566,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0445,Mathura,Mathura,Uttar Pradesh,167,9,229,27.6002671,77.58835452773536,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0627,Mau,Mau,Uttar Pradesh,168,9,230,26.03909045,83.49858462133619,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0395,Meerut,Meerut,Uttar Pradesh,169,9,232,29.0140887,77.76531141240687,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0508,Mirzapur,Mirzapur,Uttar Pradesh,170,9,233,24.9316896,82.62801628419575,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0388,Moradabad,Moradabad,Uttar Pradesh,171,9,234,28.87960185,78.78278853242594,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0394,Muzaffarnagar,Muzaffarnagar,Uttar Pradesh,172,9,237,29.44969785,77.74293325807088,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0377,Pilibhit,Pilibhit,Uttar Pradesh,173,9,265,28.49422655,80.10781260805672,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0503,Pratapgarh,Pratapgarh,Uttar Pradesh,174,9,267,25.8766868,81.8317578057397,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0504,Prayagraj,Prayagraj,Uttar Pradesh,120,9,392,25.2793187,81.90349774680553,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0361,Rae Bareli,Rae Bareli,Uttar Pradesh,175,9,271,26.20867685,81.21862977045768,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0385,Rampur,Rampur,Uttar Pradesh,176,9,281,28.7934728,79.18458064228349,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0397,Saharanpur,Saharanpur,Uttar Pradesh,177,9,289,29.98536025,77.50557178434704,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0387,Sambhal,Sambhal,Uttar Pradesh,659,9,293,28.42719275,78.55645464651963,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0630,Sant Kabir Nagar,Sant Kabir Nagar,Uttar Pradesh,178,9,294,26.755082,83.03985451976092,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0375,Shahjahanpur,Shahjahanpur,Uttar Pradesh,180,9,303,27.912868,79.74762848034882,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0398,Shamli,Shamli,Uttar Pradesh,660,9,305,29.477020449999998,77.28705151880762,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0363,Shrawasti,Shrawasti,Uttar Pradesh,181,9,310,27.67863065,81.89291132652279,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0355,Siddharthnagar,Siddharthnagar,Uttar Pradesh,182,9,311,27.251272999999998,82.8714019091878,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0365,Sitapur,Sitapur,Uttar Pradesh,183,9,318,27.502674749999997,80.833513937751,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0529,Sonbhadra,Sonbhadra,Uttar Pradesh,184,9,320,24.41519985,83.06314452436155,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0358,Sultanpur,Sultanpur,Uttar Pradesh,185,9,330,26.260473150000003,82.23805321467546,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0369,Unnao,Unnao,Uttar Pradesh,186,9,347,26.5673264,80.61981926788883,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0507,Varanasi,Varanasi,Uttar Pradesh,187,9,351,25.37217285,82.94169113991786,Uttar Pradesh,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0382,Almora,Almora,Uttarakhand,45,5,17,29.70265095,79.43263180742625,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0351,Bageshwar,Bageshwar,Uttarakhand,46,5,30,30.0087902,79.92801830528973,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0350,Chamoli,Chamoli,Uttarakhand,47,5,464,30.500367400000002,79.61947086036189,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0379,Champawat,Champawat,Uttarakhand,48,5,74,29.23429145,80.10195566594109,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0334,Dehradun,Dehradun,Uttarakhand,49,5,98,30.497373500000002,77.86293923391008,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0396,Haridwar,Haridwar,Uttarakhand,50,5,150,29.9112791,78.0087168547137,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0381,Nainital,Nainital,Uttarakhand,51,5,240,29.29499495,79.41625112686134,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0383,Pauri Garhwal,Pauri Garhwal,Uttarakhand,52,5,264,29.8473168,78.70700779046959,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0352,Pithoragarh,Pithoragarh,Uttarakhand,53,5,558,30.124818050000002,80.47773820226789,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0336,Rudraprayag,Rudraprayag,Uttarakhand,54,5,286,30.4910615,79.03612670966113,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0335,Tehri Garhwal,Tehri Garhwal,Uttarakhand,55,5,335,30.4655501,78.48395778759532,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0380,Udham Singh Nagar,Udham Singh Nagar,Uttarakhand,56,5,342,29.0455827,79.43379261580043,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0337,Uttarkashi,Uttarkashi,Uttarakhand,57,5,597,30.965093,78.63422994630938,Uttarakhand,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0609,Alipurduar,Alipurduar,West Bengal,664,19,440,26.62881685,89.45378238052393,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0571,Bankura,Bankura,West Bengal,305,19,450,23.132376999999998,87.20819250835955,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0592,Birbhum,Birbhum,West Bengal,307,19,461,24.06215315,87.69828228934051,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0610,Cooch Behar,Cooch Behar,West Bengal,308,19,732,26.25587215,89.42031357827605,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0588,Dakshin Dinajpur,Dakshin Dinajpur,West Bengal,310,19,467,25.385963099999998,88.5061090861737,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0606,Darjeeling,Darjeeling,West Bengal,309,19,469,26.836287249999998,88.30523813810001,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0577,Hooghly,Hooghly,West Bengal,312,19,490,22.90994025,88.01208246766723,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0578,Howrah,Howrah,West Bengal,313,19,486,22.4938099,88.03235167060288,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0608,Jalpaiguri,Jalpaiguri,West Bengal,314,19,495,26.6265228,88.7328203506914,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0569,Jhargram,Jhargram,West Bengal,703,19,622,22.332416950000002,86.9936687671892,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0613,Kalimpong,Kalimpong,West Bengal,702,19,624,27.02833615,88.64696783504334,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0576,Kolkata,Kolkata,West Bengal,315,19,511,22.5353584,88.36336586140465,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0587,Malda,Malda,West Bengal,316,19,525,25.0975118,88.11858967366828,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0589,Murshidabad,Murshidabad,West Bengal,319,19,534,24.290042200000002,88.3738570217341,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0575,Nadia,Nadia,West Bengal,320,19,536,23.48501185,88.55664787658,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0581,North 24 Parganas,North 24 Parganas,West Bengal,303,19,546,22.68793255,88.6622544890993,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0573,Paschim Bardhaman,Paschim Bardhaman,West Bengal,704,19,623,23.600297849999997,87.30413008873047,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0570,Paschim Medinipur,Paschim Medinipur,West Bengal,318,19,554,22.36001185,87.41115051140771,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0574,Purba Bardhaman,Purba Bardhaman,West Bengal,306,19,451,23.388408849999998,87.96067626428223,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0579,Purba Medinipur,Purba Medinipur,West Bengal,317,19,474,22.0652637,87.81813041702816,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0561,Purulia,Purulia,West Bengal,321,19,562,23.2020967,86.32289877475208,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0580,South 24 Parganas,South 24 Parganas,West Bengal,304,19,584,22.090740150000002,88.63111201828133,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts
+DIST0585,Uttar Dinajpur,Uttar Dinajpur,West Bengal,311,19,596,25.872078549999998,87.96199917504458,West Bengal,Unclassified,1,1,1,representative_point,Bharatlas LGD Districts

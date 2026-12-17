@@ -1,0 +1,52 @@
+
+location_id,location_name,state,latitude,longitude,region,terrain_type,monitor_flood,monitor_landslide,monitor_cyclone
+IND001,Srinagar,Jammu and Kashmir,34.0837,74.7973,North,Valley,1,1,0
+IND002,Jammu,Jammu and Kashmir,32.7266,74.8570,North,Foothills,1,1,0
+IND003,Shimla,Himachal Pradesh,31.1048,77.1734,North,Mountain,0,1,0
+IND004,Manali,Himachal Pradesh,32.2432,77.1892,North,Mountain,1,1,0
+IND005,Mandi,Himachal Pradesh,31.5892,76.9182,North,Mountain,1,1,0
+IND006,Dehradun,Uttarakhand,30.3165,78.0322,North,Foothills,1,1,0
+IND007,Joshimath,Uttarakhand,30.5506,79.5660,North,Mountain,0,1,0
+IND008,Rudraprayag,Uttarakhand,30.2844,78.9811,North,Mountain,1,1,0
+IND009,Haridwar,Uttarakhand,29.9457,78.1642,North,River Basin,1,0,0
+IND010,Delhi,Delhi,28.6139,77.2090,North,Urban Plain,1,0,0
+IND011,Gorakhpur,Uttar Pradesh,26.7606,83.3732,North,River Basin,1,0,0
+IND012,Varanasi,Uttar Pradesh,25.3176,82.9739,North,River Basin,1,0,0
+IND013,Patna,Bihar,25.5941,85.1376,East,River Basin,1,0,0
+IND014,Muzaffarpur,Bihar,26.1209,85.3647,East,Floodplain,1,0,0
+IND015,Bhagalpur,Bihar,25.2425,86.9842,East,River Basin,1,0,0
+IND016,Kolkata,West Bengal,22.5726,88.3639,East,Delta,1,0,1
+IND017,Digha,West Bengal,21.6278,87.5074,East,Coastal,1,0,1
+IND018,Darjeeling,West Bengal,27.0410,88.2663,East,Mountain,0,1,0
+IND019,Bhubaneswar,Odisha,20.2961,85.8245,East,Coastal Plain,1,0,1
+IND020,Puri,Odisha,19.8135,85.8312,East,Coastal,1,0,1
+IND021,Balasore,Odisha,21.4934,86.9135,East,Coastal Plain,1,0,1
+IND022,Guwahati,Assam,26.1445,91.7362,Northeast,River Basin,1,1,0
+IND023,Dibrugarh,Assam,27.4728,94.9120,Northeast,Floodplain,1,0,0
+IND024,Silchar,Assam,24.8333,92.7789,Northeast,River Basin,1,1,0
+IND025,Shillong,Meghalaya,25.5788,91.8933,Northeast,Hill,0,1,0
+IND026,Gangtok,Sikkim,27.3314,88.6138,Northeast,Mountain,0,1,0
+IND027,Itanagar,Arunachal Pradesh,27.0844,93.6053,Northeast,Foothills,1,1,0
+IND028,Aizawl,Mizoram,23.7271,92.7176,Northeast,Hill,0,1,0
+IND029,Imphal,Manipur,24.8170,93.9368,Northeast,Valley,1,1,0
+IND030,Mumbai,Maharashtra,19.0760,72.8777,West,Coastal,1,1,1
+IND031,Ratnagiri,Maharashtra,16.9902,73.3120,West,Coastal Hill,1,1,1
+IND032,Mahabaleshwar,Maharashtra,17.9307,73.6477,West,Mountain,0,1,0
+IND033,Surat,Gujarat,21.1702,72.8311,West,River Basin,1,0,1
+IND034,Porbandar,Gujarat,21.6417,69.6293,West,Coastal,1,0,1
+IND035,Bhuj,Gujarat,23.2419,69.6669,West,Arid Plain,1,0,1
+IND036,Panaji,Goa,15.4909,73.8278,West,Coastal,1,0,1
+IND037,Bhopal,Madhya Pradesh,23.2599,77.4126,Central,Plateau,1,0,0
+IND038,Jabalpur,Madhya Pradesh,23.1815,79.9864,Central,River Basin,1,0,0
+IND039,Nagpur,Maharashtra,21.1458,79.0882,Central,Urban Plain,1,0,0
+IND040,Raipur,Chhattisgarh,21.2514,81.6296,Central,Plain,1,0,0
+IND041,Chennai,Tamil Nadu,13.0827,80.2707,South,Coastal,1,0,1
+IND042,Nagapattinam,Tamil Nadu,10.7672,79.8449,South,Coastal,1,0,1
+IND043,Kanyakumari,Tamil Nadu,8.0883,77.5385,South,Coastal,1,0,1
+IND044,Ooty,Tamil Nadu,11.4102,76.6950,South,Mountain,0,1,0
+IND045,Kalpetta,Kerala,11.6087,76.0834,South,Hill,1,1,0
+IND046,Kochi,Kerala,9.9312,76.2673,South,Coastal,1,0,1
+IND047,Munnar,Kerala,10.0889,77.0595,South,Mountain,0,1,0
+IND048,Mangaluru,Karnataka,12.9141,74.8560,South,Coastal,1,1,1
+IND049,Kodagu,Karnataka,12.4244,75.7382,South,Hill,1,1,0
+IND050,Visakhapatnam,Andhra Pradesh,17.6868,83.2185,South,Coastal,1,1,1

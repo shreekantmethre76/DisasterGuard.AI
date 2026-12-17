@@ -1,0 +1,267 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "total_chunks": 26,
+  "chunks": [
+    {
+      "chunk_id": 1,
+      "text": "VULNERABILITY PROFILE OF INDIA India has been vulnerable, in varying degrees, to a large number of natural, as well as, human-made disasters on account of its unique geo-climatic and socio- economic conditions. Out of 35 states and union territories in the country, 27 are disaster prone. Almost 58.6 percent of the landmass is prone to earthquakes of moderate to very high intensity; over 40 million hectares (12 per cent of land) are prone to floods and river erosion; of the 7,516 km long coastline, close to 5,700 km is prone to cyclones and tsunamis; 68 per cent of the cultivable area is vulnerable to drought and hilly areas are at risk from landslides and avalanches. HAZARD PROFILE OF INDIA India is one of the ten worst disaster prone countries of the world. The country is prone to disasters due to number of factors; both natural and human induced, including adverse",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 2,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 2,
+      "text": "is one of the ten worst disaster prone countries of the world. The country is prone to disasters due to number of factors; both natural and human induced, including adverse geo-climatic conditions, topographic features, environmental degradation, population growth, urbanization, unscientific development practices etc. The four distinct regions of the country i.e. Himalayan region, the alluvial plains, the hilly part of peninsula, and the coastal zone have their own specific problems. • The Himalayan region is prone to frequent seismic activities. As a result of various major river systems flowing from Himalaya and huge quantity of sediment brought down by them, the region is exposed to river channel siltation, resulting into frequent floods. • The western parts of the country is very frequently hit by drought situation. The unusual change in the temperature and pressure gradient over ocean, results in cyclones in coastal regions. The geo-tectonic movements inside the ocean floor",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 2,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 3,
+      "text": "very frequently hit by drought situation. The unusual change in the temperature and pressure gradient over ocean, results in cyclones in coastal regions. The geo-tectonic movements inside the ocean floor makes the coastal region prone to tsunami disaster too. India with its extended coast line is exposed to five to six tropical cyclones on an average, both from the Arabian Sea and the Bay of Bengal annually. • Various human induced activities like increasing demographic pressure, deteriorating environmental conditions, deforestation, unscientific development, faulty agricultural practices over grazing, unplanned urbanisation, etc. are also responsible for accelerated impact and increase in frequencies of disasters in the country. 2",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 2,
+      "category": "general",
+      "word_count": 106
+    },
+    {
+      "chunk_id": 4,
+      "text": "DISASTER MANAGEMENT FRAMEWORK IN INDIA The institutional structure of disaster management in India is currently in state of transition. The new setup, following the implementation of the Disaster Management Act, 2005 is evolving; while the previous structure also continues to be functional. The National Disaster Management Authority has been established at the centre and the State Disaster Management Authority at state and district authority at district level are gradually being formalized. DISASTER MANAGEMENT ACT, 2005 The Act provides institutional mechanisms for drawing up and monitoring the implementation of disaster management in India. It also ensures implementation of the policies by various wings of the Government for prevention and mitigation of disasters and prompt response to any disaster situation. NATIONAL POLICY ON DISASTER MANAGEMENT (2009) The salient features of National Policy on Disaster Management are: • A holistic and pro-active approach for Prevention, Mitigation and Preparedness will be adopted for Disaster",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 3,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 5,
+      "text": "ON DISASTER MANAGEMENT (2009) The salient features of National Policy on Disaster Management are: • A holistic and pro-active approach for Prevention, Mitigation and Preparedness will be adopted for Disaster Management. • Each Ministry/Department of the Central/State Government will set apart an appropriate quantum of funds under the Plan for specific schemes/projects addressing vulnerability reduction and preparedness. • Where there is a shelf of projects, projects addressing mitigation will be given priority. Mitigation measures shall be built into the on-going schemes/programs. • Each project in a hazard prone area will have mitigation as an essential term of reference. The project report will include a statement as to how the project addresses vulnerability reduction. • There will be close interaction with the corporate sector, non-government organization and the media in the national efforts for disaster prevention/vulnerable reduction. • Institutional structures/appropriate chain of command will be built up and appropriate training imparted",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 3,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 6,
+      "text": "the corporate sector, non-government organization and the media in the national efforts for disaster prevention/vulnerable reduction. • Institutional structures/appropriate chain of command will be built up and appropriate training imparted to disaster managers at various levels to ensure coordinated and quick response. • A culture of planning and preparedness is to be inculcated at all levels for capacity building measures. • Standard Operating Procedures and Disaster Management Plan at state and district levels as well as by relevant central government departments for handling specific disasters will be laid down. • Construction designs must correspond to the requirements as laid down in relevant Indian Standards. • All lifeline buildings in seismic zones III, IV & V viz - hospitals, railway stations, airports/airport control towers, fire station buildings, bus stands, major administrative centre will need to be evaluated and, if necessary, retro-fitted. • The existing relief codes in all the States will",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 3,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 7,
+      "text": "airports/airport control towers, fire station buildings, bus stands, major administrative centre will need to be evaluated and, if necessary, retro-fitted. • The existing relief codes in all the States will be revised to develop them into disaster management codes/manuals for institutionalizing the planning process with particular attention to mitigation and preparedness. • Community involvement and awareness generation, particularly that of the vulnerable segments of population and woman has been emphasized as necessary for sustainable disaster risk reduction. 3",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 3,
+      "category": "general",
+      "word_count": 78
+    },
+    {
+      "chunk_id": 8,
+      "text": "Floods Flood Before & During A All your family members should know the safe route to nearest shelter/raised shelters or designated (identified) flood shelter. A Tune into your local radio/TV for warnings and advice. A Have an emergency kit ready with basic medicines and sanitary pads, baby food items, important documents etc. A Keep dry food, drinking water and clothes ready. A Drink preferably boiled water. Keep your food covered, don’t take heavy meals. A Use sandbags to seal entry points around doors and vents. Also, seal windows if the water is likely to rise that high. A Do not let children and pregnant woman remain empty stomach. A Be careful of snake bites which are common in post floods. After A Pack warm clothing, essential medication, valuables, personal papers, etc. in waterproof bags, to be taken with your emergency kit. A Move to high rise floor, keep your clothing",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 4,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 9,
+      "text": "After A Pack warm clothing, essential medication, valuables, personal papers, etc. in waterproof bags, to be taken with your emergency kit. A Move to high rise floor, keep your clothing and valuables onto beds, tables etc. to save them from getting wet. A Turn off the main power supply. Do not use electrical appliances, which have been in floodwater. A Do not get into water of unknown depth and current. A Do not allow children to play in, or near flood waters. 4",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 4,
+      "category": "general",
+      "word_count": 83
+    },
+    {
+      "chunk_id": 10,
+      "text": "Cyclone Cyclone Before & During A Listen to radio or TV weather reports. A Identify safe shelter in your area. A Keep your emergency kit with basic food supply, medicines, torch and batteries etc. A Doors, windows, roof and walls should be strengthened before the cyclone season through retrofitting and repairing. Store adequate food grains and water in safe places. A Keep flashlights, candles, and matches in case of power outages. A Do not venture into the sea. A Remain indoors until advised that the cyclone has passed away. A Do not take shelter close to trees or heavy constructions such as bridges etc. A Write each child’s name, address, and contact number on a piece of paper and place it in the child’s pocket. A If you are outside, be aware of the dangers of flying objects, falling trees, buildings that may collapse, and damaged power lines. A If",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 5,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 11,
+      "text": "it in the child’s pocket. A If you are outside, be aware of the dangers of flying objects, falling trees, buildings that may collapse, and damaged power lines. A If you are in a car, do not try to outdrive a cyclone or heavy winds: if it changes course you will be in danger of being picked up in your vehicle. Remain in the car preferably halting at a safe place. A Conduct Mock Drills for yourself and the community for evacuation. After A After the winds die down, wait for at least one and a half hours before leaving your shelter. A Do not go out till officially advised that it is safe. If evacuated, wait till advised to go back. A Do not use power points until they have been checked. A Use the recommended route to return to your home. Do not rush. A Be careful of",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 5,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 12,
+      "text": "go back. A Do not use power points until they have been checked. A Use the recommended route to return to your home. Do not rush. A Be careful of fallen powers lines, damaged roads and houses, fallen trees. 5",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 5,
+      "category": "general",
+      "word_count": 40
+    },
+    {
+      "chunk_id": 13,
+      "text": "Fire Fire Do’s A Get your premises fire audited; check for loose electric connections; don’t store combustible material near loose electric wires. A In case of fire, dial 101. A If trapped lay down/sit near the floor; curtail entry of smoke into the room; look for exit; breathe through wet cloth; learn at least two escape routes and ensure they are free from obstacles. A Remain calm, unplug all electrical appliances. Meet at safe place after exit. A Keep buckets of water and blankets ready. Keep fire extinguishers ready and regularly re-fill them. A If clothes catch fire, STOP, DROP and ROLL. Conduct regular drills. A In case of uncontrolled fire, wrap the victim in a blanket, till the fire ceases. Don’ts A Don’t burn crackers in crowded, congested places, narrow lanes or inside the house. A Don’t cover crackers with tin containers or glass bottles for extra sound effect.",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 6,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 14,
+      "text": "ceases. Don’ts A Don’t burn crackers in crowded, congested places, narrow lanes or inside the house. A Don’t cover crackers with tin containers or glass bottles for extra sound effect. A Avoid long loose clothes, as they are fast in catching fire. A Don’t dispose lighted cigarette ends carelessly. A Don’t remove burnt clothing (unless it comes off easily). A Don’t apply adhesive dressing on the burnt area. 6",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 6,
+      "category": "general",
+      "word_count": 69
+    },
+    {
+      "chunk_id": 15,
+      "text": "Landslide Landslide Before & During A Avoid building houses near steep slopes, close to mountain edges, near drainage ways or along natural erosion valleys. A Become familiar with land around you. Avoid areas with debris flow. A In mudflow areas, build channels to direct the flow around buildings. A Stay alert and awake. Stay Calm and do not panic. Stay together. A Inform the nearest tehsil/ district headquarters. A Plant trees and mesh the hillocks to protect soil from eroding. A Listen for unusual sounds that might indicate moving debris, such as trees cracking or boulders knocking together. A Move away from the path of a landslide or debris flow as quickly as possible. A Avoid river valleys and low-lying areas. A If you are near a stream or channel, be alert for any sudden increase or decrease in water flow and notice whether the water changes from clear to",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 7,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 16,
+      "text": "areas. A If you are near a stream or channel, be alert for any sudden increase or decrease in water flow and notice whether the water changes from clear to muddy. It is a sign of mudslide/landslide nearby. A Restore the place/area after normalcy. After A Go to designated public shelter if you have been asked to evacuate. A Stay away from the slide area as there may be a danger of additional slides. A Check for injured and trapped persons near the slide, without entering the direct slide area. Direct rescuers to their locations. A Do not move the injured person without rendering first aid unless in acute danger state. A Do not drink contaminated water from rivers, springs, wells etc. 7",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 7,
+      "category": "general",
+      "word_count": 123
+    },
+    {
+      "chunk_id": 17,
+      "text": "Drought Drought Before & During A Never waste water, use it to water your indoor plants or garden. A Repair dripping taps by replacing washers. A Check all plumbing for leaks and get them repaired. A Choose appliances that are more energy and water efficient. A Plant drought- tolerant grasses, shrubs and trees (plants that thrive on less water). A Install irrigation devices that are most water efficient for each use, such as micro and drip irrigation. A Consider rainwater harvesting wherever practical. A Avoid flushing the toilet unnecessarily. A Avoid letting the water run while brushing your teeth, washing your face or shaving etc. Use buckets instead of showers while bathing. A Store dry ration wherever possible. A Emphasize on land-use planning for resilience to drought situation. 8",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 8,
+      "category": "general",
+      "word_count": 129
+    },
+    {
+      "chunk_id": 18,
+      "text": "Tsunami Tsunami Before & During A Find out if your home is in a danger area. A People living along the coast should consider an earthquake or a strong ground rumbling as a warning signal. A If a “tsunami watch” turns into a “tsunami warning,” prepare to evacuate your home. A As the tsunami nears the coast, the waves slow down and increase in height. A Try and climb a raised platform or climb the highest floor of any house or building which you might see. A Make evacuation plans and a safe route for evacuation. Stay away from the beach. A Listen to a radio or television to get the latest information and be ready to evacuate if asked to do so. A Familiarize yourself with warning signs, such as a sudden change in the level of coastal waters. A If you hear an official warning, evacuate at once.",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 9,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 19,
+      "text": "to do so. A Familiarize yourself with warning signs, such as a sudden change in the level of coastal waters. A If you hear an official warning, evacuate at once. Return home only after authorities advice it is safe to do so. A Tsunamis often cause severe floods; make sure that you are prepared to cope. A Keep your car filled with fuel so that you can drive to safety quickly. After A Stay tuned to battery- operated radio for the latest emergency information. A Help injured and trapped persons. Provide for first aid. A Stay away from flooded and damaged areas until officials say it is safe to return. A Enter your home with caution. A Use flashlight when entering damaged houses. Check for electrical short circuit and live wires. A Check food supplies and test drinking water. 9",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 9,
+      "category": "general",
+      "word_count": 140
+    },
+    {
+      "chunk_id": 20,
+      "text": "Epidemics Epidemics Before & During A Store drinking water and food to last for few days. Use boiled or filtered water to avoid contamination. A Keep a stock of non-prescribed basic medicines such as pain relievers, stomach remedies, cough and cold medicines, fever, fluids with electrolytes, and vitamins, sanitary pads, baby food items etc. A Volunteer with local groups to prepare and assist with emergency response, If possible. A Keep your surrounding clean and do not let the water be stagnant in neighborhood. After A Avoid close contact with people who are sick. If possible, stay at home when you are sick. Do not share usable items. You will help prevent others from catching your illness. A When sick, keep distance from others to protect them from catching infections. A Cover your mouth and nose with a tissue when coughing or sneezing. A Washing your hands (with soap if possible)",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 10,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 21,
+      "text": "distance from others to protect them from catching infections. A Cover your mouth and nose with a tissue when coughing or sneezing. A Washing your hands (with soap if possible) often will help protect you from germs. A Avoid touching your eyes, nose or mouth to prevent spread of germs. 10",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 10,
+      "category": "general",
+      "word_count": 51
+    },
+    {
+      "chunk_id": 22,
+      "text": "Earthquake Earthquake Before & During A Make new constructions earthquake resistant in consultation with professional structural engineer, if possible. A Prepare a family disaster plan including • preparation of emergency kit which shall make you self-sufficient for a minimum of three days with adequate supply of drinking water, dry food items, stock of basic medicines, sanitary pads, baby food items etc. • Identification of a few safe family meeting places; pick easy to identify, open and accessible places that you can easily reach. A Conduct regular Mock Drills for school children. A Falling objects must be given additional fixing so that they don’t fall while shaking and cause harm. A During an earthquake stay calm; if inside, Stay inside. DROP, COVER and HOLD! DROP under firm furniture. COVER as much of your head and upper body as you can. Stay away from mirrors and windows. Do not exit the building",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 11,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 23,
+      "text": "COVER and HOLD! DROP under firm furniture. COVER as much of your head and upper body as you can. Stay away from mirrors and windows. Do not exit the building during the shaking. Do not use lift. A If outdoors, move to an open area away from all structure, especially building, bridges, trees and overhead power lines. After A Move cautiously, and check for unstable objects and other hazards above and around you. A Check yourself for injuries. Help those in need. A Check all power connections at home/ office before switching them ON. A BEWARE: chances of Short circuits might happen. A Stay out of damaged buildings. A Anticipate aftershocks, especially if the shaking lasted longer than two minutes. A Listen to the radio or watch local TV for emergency information and additional safety instructions. 11",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 11,
+      "category": "general",
+      "word_count": 137
+    },
+    {
+      "chunk_id": 24,
+      "text": "NATIONAL INSTITUTE OF DISASTER MANAGEMENT The National Institute of Disaster Management is one of the youngest national institute in the country. NIDM acts with nodal national responsibilities for human resource development, capacity building, training research, documentation and policy advocacy in the field of disaster management. The institute has strategic partnerships with number of academic, research and technical organizations in India and around the world. It promotes networking among knowledge institutes and encourages inter- disciplinary research on different aspects of disaster management. VISION • To be a premier Institute of Excellence for training and research on disaster risk mitigation and management in India and to be recognized as one of the leading Institutions at the International level in the field. • To strive relentlessly towards making a disaster free India by developing and promoting a culture of prevention and preparedness at all levels. THRUST AREAS TRAINING Face-to-Face: NIDM conducts both in-campus",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 12,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 25,
+      "text": "To strive relentlessly towards making a disaster free India by developing and promoting a culture of prevention and preparedness at all levels. THRUST AREAS TRAINING Face-to-Face: NIDM conducts both in-campus and off-campus training programmes on various themes covering a wide range of subjects and sectors in the field of disaster management for senior and middle-level government officials and others. In addition to face-to-face programmes, NIDM also conducts training programmes in blended mode. Web-Based Training: The institute conducts online training programme on various specialized subjects related to disaster management. Users can register and further use online study portal. Self-Study Courses: The Institute has introduced web-based self-study courses which can be remotely accessed from anywhere and used anytime. These are mostly intended for knowledge sharing and sensitization on Disaster Management propose. PUBLICATIONS • Journal ‘Disaster & Development’ • Proceedings • Training Modules • Quarterly Newsletter ‘Tidings’ • Case Study/Research • NIDM Annual",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 12,
+      "category": "general",
+      "word_count": 150
+    },
+    {
+      "chunk_id": 26,
+      "text": "for knowledge sharing and sensitization on Disaster Management propose. PUBLICATIONS • Journal ‘Disaster & Development’ • Proceedings • Training Modules • Quarterly Newsletter ‘Tidings’ • Case Study/Research • NIDM Annual Report RESEARCH & DOCUMENTATION NIDM documents major disasters taking place in the country to learn the lessons on its management and use the case studies as resource materials for the training classes and simulation exercises. Action oriented Research Projects are also undertaken by Institute. POLICY STUDIES NIDM provides assistance in national level policy formulation and state level policies, strategies and frameworks. For details please visit the institute website: www.nidm.gov.in NIDM Campus, Sector 29, Rohini, Delhi NIDM Southern Campus, Krishna District, Andhra Pradesh * Source: www.ndma.gov.in 12",
+      "source": "nidm_disaster_guidelines.pdf",
+      "source_path": "general/nidm_disaster_guidelines.pdf",
+      "source_url": "https://www.nidm.mha.gov.in/PDF/IEC/SZ_NIDM25.pdf",
+      "page": 12,
+      "category": "general",
+      "word_count": 116
+    }
+  ]
+}

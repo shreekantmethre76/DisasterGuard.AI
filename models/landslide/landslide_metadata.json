@@ -1,0 +1,76 @@
+{
+    "model_name": "Advanced XGBoost",
+    "disaster_type": "Rainfall-triggered landslide",
+    "algorithm": "XGBClassifier",
+    "total_samples": 1418,
+    "training_samples": 978,
+    "testing_samples": 440,
+    "total_features": 22,
+    "base_features": [
+        "rainfall_1d",
+        "rainfall_3d",
+        "rainfall_7d",
+        "rainfall_15d",
+        "rainfall_max_15d",
+        "rainfall_avg_7d",
+        "soil_moisture_1d",
+        "soil_moisture_3d",
+        "soil_moisture_7d",
+        "soil_moisture_15d",
+        "temperature_avg_7d",
+        "elevation_m",
+        "slope_degree",
+        "elevation_std_m",
+        "local_relief_m"
+    ],
+    "advanced_features": [
+        "recent_rainfall_ratio",
+        "rainfall_acceleration",
+        "antecedent_rainfall",
+        "soil_moisture_change",
+        "rainfall_slope_interaction",
+        "moisture_slope_interaction",
+        "rainfall_relief_interaction"
+    ],
+    "training_accuracy": 0.7341513292433538,
+    "testing_accuracy": 0.6886363636363636,
+    "precision": 0.6860986547085202,
+    "recall": 0.6954545454545454,
+    "f1_score": 0.690744920993228,
+    "roc_auc": 0.7505165289256198,
+    "cv_roc_auc": 0.7250002345905124,
+    "best_parameters": {
+        "subsample": 0.8,
+        "reg_lambda": 20,
+        "reg_alpha": 1,
+        "n_estimators": 100,
+        "min_child_weight": 7,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "gamma": 0,
+        "colsample_bytree": 0.8
+    },
+    "class_mapping": {
+        "0": "Background sample",
+        "1": "Reported landslide"
+    },
+    "weather_window_days": 15,
+    "include_prediction_day": false,
+    "timezone": "Asia/Kolkata",
+    "weather_sources": {
+        "rainfall_temperature": "ERA5",
+        "soil_moisture": "ERA5-Land",
+        "elevation": "Open-Meteo Elevation API"
+    },
+    "terrain_sampling_radius_km": 1,
+    "validation_method": "Chronological matched-pair split",
+    "decision_threshold": 0.5,
+    "limitations": [
+        "Background samples are proxy negatives",
+        "Model scores are not calibrated landslide probabilities",
+        "Terrain slope is a neighborhood approximation",
+        "Spatial dependence requires further validation",
+        "Independent external validation is required",
+        "Not an operational disaster warning system"
+    ]
+}

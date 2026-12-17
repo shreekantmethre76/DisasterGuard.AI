@@ -1,0 +1,673 @@
+
+/* DisasterGuard AI - National Dashboard */
+
+.national-section {
+    --national-bg: #111c2e;
+    --national-border: #26364c;
+    --national-text: #e2e8f0;
+    --national-muted: #94a3b8;
+    --national-accent: #22d3ee;
+    color: var(--national-text);
+}
+
+.national-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    border: 1px solid #155e75;
+    background: linear-gradient(
+        120deg,
+        #102b40,
+        #102035,
+        #111827
+    );
+}
+
+.national-eyebrow {
+    color: #67e8f9;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.national-banner h2 {
+    font-size: clamp(24px, 3vw, 34px);
+    margin: 12px 0;
+    color: #f8fafc;
+}
+
+.national-banner p {
+    color: #a5b8cc;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.national-banner-icon svg {
+    width: 110px;
+    height: 110px;
+    color: #22d3ee;
+    opacity: 0.65;
+    stroke-width: 1;
+}
+
+.national-banner-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.national-section button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.national-section button svg {
+    width: 17px;
+    height: 17px;
+}
+
+.national-section button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.national-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #26364c;
+    color: #cbd5e1;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.national-status[data-status="success"] {
+    background: #064e3b;
+    color: #6ee7b7;
+}
+
+.national-status[data-status="partial"],
+.national-status[data-status="stale"] {
+    background: #422c12;
+    color: #fcd34d;
+}
+
+.national-status[data-status="failed"],
+.national-status[data-status="unavailable"] {
+    background: #451a24;
+    color: #fca5a5;
+}
+
+.national-update-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    background: var(--national-bg);
+    border: 1px solid var(--national-border);
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.national-update-bar span {
+    display: block;
+    font-size: 12px;
+    color: var(--national-muted);
+    margin-bottom: 6px;
+}
+
+.national-update-bar strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.national-stat-grid,
+.national-disaster-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.national-card {
+    min-width: 0;
+    padding: 22px;
+    border-radius: 14px;
+    background: var(--national-bg);
+    border: 1px solid var(--national-border);
+    transition: border-color 0.2s;
+}
+
+.national-card:hover {
+    border-color: #3e6079;
+}
+
+.national-card > svg,
+.national-card-heading > svg {
+    width: 26px;
+    height: 26px;
+    color: var(--national-accent);
+    margin-bottom: 14px;
+}
+
+.national-card p {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.national-card h3 {
+    color: #f8fafc;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.national-card > span {
+    color: var(--national-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.national-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.national-card-heading span {
+    font-size: 10px;
+    text-align: right;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.national-card .national-card-detail {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--national-border);
+    color: var(--national-muted);
+    font-size: 12px;
+}
+
+.national-flood {
+    border-top: 3px solid #38bdf8;
+}
+
+.national-flood svg {
+    color: #38bdf8;
+}
+
+.national-earthquake {
+    border-top: 3px solid #fbbf24;
+}
+
+.national-earthquake svg {
+    color: #fbbf24;
+}
+
+.national-cyclone {
+    border-top: 3px solid #a78bfa;
+}
+
+.national-cyclone svg {
+    color: #a78bfa;
+}
+
+.national-landslide {
+    border-top: 3px solid #fb923c;
+}
+
+.national-landslide svg {
+    color: #fb923c;
+}
+
+.national-wind-panel {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+    padding: 22px;
+}
+
+.national-wind-panel > svg {
+    color: #facc15;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.national-wind-panel > div {
+    flex: 1;
+}
+
+.national-wind-panel h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.national-wind-panel p {
+    color: var(--national-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.national-wind-panel > strong {
+    font-size: 30px;
+    color: #facc15;
+}
+
+.national-panel {
+    margin-bottom: 24px;
+    padding: 24px;
+}
+
+.national-map-placeholder {
+    min-height: 280px;
+    border: 1px dashed #36516a;
+    border-radius: 12px;
+    background: #0c1728;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+    padding: 20px;
+}
+
+.national-map-placeholder > svg {
+    width: 54px;
+    height: 54px;
+    color: #22d3ee;
+}
+
+.national-map-placeholder p,
+.national-map-placeholder span {
+    color: var(--national-muted);
+    font-size: 13px;
+}
+
+.national-ai-answer {
+    margin-top: 20px;
+    background: #0d1727;
+    border: 1px solid var(--national-border);
+    border-radius: 12px;
+    padding: 22px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.national-ai-answer h4 {
+    font-size: 16px;
+    color: #67e8f9;
+    margin: 18px 0 8px;
+}
+
+.national-ai-answer h4:first-child {
+    margin-top: 0;
+}
+
+.national-ai-answer p {
+    margin-bottom: 10px;
+}
+
+.national-ai-answer ul {
+    padding-left: 24px;
+    margin-bottom: 12px;
+}
+
+.national-ai-answer li {
+    margin-bottom: 6px;
+}
+
+.national-muted {
+    color: var(--national-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.national-notice {
+    background: #172235;
+    border: 1px solid #36465d;
+    border-radius: 10px;
+    padding: 15px 18px;
+    margin-bottom: 22px;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.national-notice p {
+    margin-top: 8px;
+}
+
+.national-search {
+    width: 100%;
+    background: #0d1727;
+    border: 1px solid var(--national-border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    color: #e2e8f0;
+    margin: 12px 0 18px;
+    font: inherit;
+}
+
+.national-search:focus {
+    outline: 2px solid #0891b2;
+}
+
+.national-table-wrapper {
+    overflow: auto;
+    max-height: 420px;
+}
+
+.national-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+.national-table th,
+.national-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--national-border);
+}
+
+.national-table th {
+    position: sticky;
+    top: 0;
+    background: #18283d;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.national-table td {
+    color: #cbd5e1;
+}
+
+.national-table tbody tr:hover {
+    background: #19283b;
+}
+
+.national-spinning {
+    animation: national-spin 1s linear infinite;
+}
+
+@keyframes national-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1200px) {
+    .national-stat-grid,
+    .national-disaster-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .national-banner {
+        padding: 22px;
+    }
+
+    .national-banner-icon {
+        display: none;
+    }
+
+    .national-update-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .national-stat-grid,
+    .national-disaster-grid {
+        gap: 10px;
+    }
+
+    .national-card {
+        padding: 15px;
+    }
+
+    .national-card h3 {
+        font-size: 26px;
+    }
+
+    .national-panel {
+        padding: 16px;
+    }
+
+    .national-table {
+        min-width: 500px;
+    }
+
+    .national-ai-answer {
+        padding: 15px;
+    }
+
+    .national-wind-panel {
+        padding: 15px;
+    }
+}
+
+/* ==========================================
+   NATIONAL INTERACTIVE MAP
+   ========================================== */
+
+.national-map-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.national-map-controls select,
+.national-map-controls input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #0d1727;
+    color: #e2e8f0;
+    font: inherit;
+    font-size: 13px;
+}
+
+.national-map-controls select:focus,
+.national-map-controls input:focus {
+    outline: 2px solid #0891b2;
+}
+
+.national-map-layers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin-bottom: 18px;
+    padding: 14px;
+    background: #0d1727;
+    border: 1px solid #26364c;
+    border-radius: 10px;
+}
+
+.national-map-layers label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #cbd5e1;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.national-map-layers input {
+    accent-color: #22d3ee;
+    cursor: pointer;
+}
+
+.national-map-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.national-map-dot.monitoring {
+    background: #22d3ee;
+}
+
+.national-map-dot.flood {
+    background: #2563eb;
+}
+
+.national-map-dot.earthquake {
+    background: #eab308;
+}
+
+.national-map-dot.cyclone {
+    background: #a855f7;
+}
+
+.national-map-dot.landslide {
+    background: #f97316;
+}
+
+.national-map-dot.strong-wind {
+    background: #ef4444;
+}
+
+.national-leaflet-map {
+    width: 100%;
+    height: 580px;
+    min-height: 350px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    background: #0d1727;
+    overflow: hidden;
+    isolation: isolate;
+    z-index: 1;
+}
+
+.national-map-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.national-marker-icon {
+    background: transparent;
+    border: none;
+}
+
+.national-marker-circle {
+    display: block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #22d3ee;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 6px #00000055;
+}
+
+.national-disaster-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid white;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 2px 8px #00000066;
+}
+
+.national-cluster-icon {
+    background: transparent;
+    border: none;
+}
+
+.national-cluster-circle {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #0891b2;
+    color: white;
+    border: 3px solid #67e8f9;
+    box-shadow: 0 0 0 5px #0891b244;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.national-leaflet-map .leaflet-popup-content-wrapper,
+.national-leaflet-map .leaflet-popup-tip {
+    background: #142033;
+    color: #e2e8f0;
+}
+
+.national-leaflet-map .leaflet-popup-content {
+    margin: 16px;
+    min-width: 210px;
+}
+
+.national-popup h4 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    color: #67e8f9;
+}
+
+.national-popup p {
+    margin: 6px 0;
+    color: #cbd5e1;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.national-popup strong {
+    color: #f8fafc;
+}
+
+.national-popup .national-popup-note {
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+    margin-top: 12px;
+    padding-top: 10px;
+    font-size: 11px;
+}
+
+@media (max-width: 768px) {
+
+    .national-map-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .national-leaflet-map {
+        height: 420px;
+    }
+
+    .national-map-layers {
+        gap: 12px;
+    }
+
+}
